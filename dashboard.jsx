@@ -62,7 +62,7 @@ const DEFAULT_DATA = {
       7071150,
       2113100,
       1694000,
-      10316000,
+      10388500,
       0
     ],
     "custom": [
@@ -1064,8 +1064,8 @@ const DEFAULT_DATA = {
   "topProducts": [
     {
       "name": "Apoyo Animal (S) + Keyring",
-      "qty": 221,
-      "amount": 3231000
+      "qty": 222,
+      "amount": 3246000
     },
     {
       "name": "T-shirt",
@@ -1116,7 +1116,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 20958899.97
+      "amount": 21031399.97
     },
     {
       "method": "Card",
@@ -1138,19 +1138,19 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1809,
-      "gross": 34748500,
-      "net": 32591349.490000002,
+      "qty": 1810,
+      "gross": 34751000,
+      "net": 32593849.490000002,
       "discount": 2157150.51,
-      "count": 937
+      "count": 938
     },
     {
       "vendor": "Apoyo",
-      "qty": 792,
-      "gross": 10502000,
-      "net": 10132800.984000001,
-      "discount": 369199.016,
-      "count": 322
+      "qty": 804,
+      "gross": 10578000,
+      "net": 10202800.984000001,
+      "discount": 375199.016,
+      "count": 325
     },
     {
       "vendor": "4Africa",
@@ -1211,7 +1211,7 @@ const DEFAULT_DATA = {
       5703850,
       1479800,
       1224000,
-      7911000,
+      7913500,
       0
     ],
     "Apoyo": [
@@ -1225,7 +1225,7 @@ const DEFAULT_DATA = {
       1163300,
       433300,
       452000,
-      1687000,
+      1757000,
       0
     ],
     "Jerrybag": [
@@ -1296,7 +1296,7 @@ const DEFAULT_DATA = {
     77,
     20,
     26,
-    98,
+    100,
     0
   ],
   "posMonthlyQty": [
@@ -1310,7 +1310,7 @@ const DEFAULT_DATA = {
     391,
     102,
     99,
-    512,
+    525,
     0
   ],
   "allProducts": [
@@ -1389,7 +1389,7 @@ const DEFAULT_DATA = {
         3,
         0,
         0,
-        8,
+        9,
         0
       ],
       "amount": [
@@ -1403,7 +1403,7 @@ const DEFAULT_DATA = {
         7500,
         0,
         0,
-        20000,
+        22500,
         0
       ]
     },
@@ -1699,7 +1699,7 @@ const DEFAULT_DATA = {
         1,
         1,
         1,
-        8,
+        13,
         0
       ],
       "amount": [
@@ -1713,7 +1713,7 @@ const DEFAULT_DATA = {
         5000,
         4500,
         5000,
-        40000,
+        65000,
         0
       ]
     },
@@ -2102,7 +2102,7 @@ const DEFAULT_DATA = {
         31,
         9,
         7,
-        24,
+        25,
         0
       ],
       "amount": [
@@ -2116,7 +2116,7 @@ const DEFAULT_DATA = {
         453000,
         135000,
         105000,
-        360000,
+        375000,
         0
       ]
     },
@@ -2257,7 +2257,7 @@ const DEFAULT_DATA = {
         30,
         0,
         6,
-        38,
+        44,
         0
       ],
       "amount": [
@@ -2271,7 +2271,7 @@ const DEFAULT_DATA = {
         150000,
         0,
         30000,
-        192000,
+        222000,
         0
       ]
     },
@@ -6868,11 +6868,11 @@ const DEFAULT_DATA = {
         "count": 50
       },
       {
-        "qty": 308,
-        "gross": 8024000,
-        "net": 7911000,
+        "qty": 309,
+        "gross": 8026500,
+        "net": 7913500,
         "discount": 113000,
-        "count": 197
+        "count": 198
       },
       {
         "qty": 0,
@@ -6954,11 +6954,11 @@ const DEFAULT_DATA = {
         "count": 17
       },
       {
-        "qty": 148,
-        "gross": 1723000,
-        "net": 1687000,
-        "discount": 36000,
-        "count": 52
+        "qty": 160,
+        "gross": 1799000,
+        "net": 1757000,
+        "discount": 42000,
+        "count": 55
       },
       {
         "qty": 0,
@@ -7475,8 +7475,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Bottle Sticker",
-        "qty": 31,
-        "amount": 77500
+        "qty": 32,
+        "amount": 80000
       },
       {
         "name": "Ribbon Hair Band (S)",
@@ -7525,8 +7525,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Hair Band (L)",
-        "qty": 42,
-        "amount": 209500
+        "qty": 47,
+        "amount": 234500
       },
       {
         "name": "Picnic bag",
@@ -7590,8 +7590,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Animal (S) + Keyring",
-        "qty": 221,
-        "amount": 3231000
+        "qty": 222,
+        "amount": 3246000
       },
       {
         "name": "Phone Case Card",
@@ -7615,8 +7615,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Cup Coaster",
-        "qty": 192,
-        "amount": 995400.984
+        "qty": 198,
+        "amount": 1025400.984
       },
       {
         "name": "Fortune Fish (S)",
@@ -13108,7 +13108,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-11-30T13:57:05.079Z"
+  "lastUploadedAt": "2026-11-30T15:40:35.035Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
