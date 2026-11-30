@@ -810,11 +810,11 @@ const DEFAULT_DATA = {
       "groupId": 33,
       "month": 10,
       "customer": "Coffee at last",
-      "amount": 15000,
-      "note": "",
+      "amount": 0,
+      "note": "balance 3,832,400",
       "category": "Hotel/Restaurant",
-      "product": "t-shirts with printing",
-      "qty": 1
+      "product": "colloar tshirts with logo",
+      "qty": 150
     },
     {
       "id": 39,
@@ -914,6 +914,17 @@ const DEFAULT_DATA = {
       "category": "NGO/Institution",
       "product": "t-shirts with printing",
       "qty": 22
+    },
+    {
+      "id": 50,
+      "groupId": 41,
+      "month": 10,
+      "customer": "Coffee at last",
+      "amount": 15000,
+      "note": "additional order",
+      "category": "Hotel/Restaurant",
+      "product": "t-shirts with printing",
+      "qty": 1
     }
   ],
   "customLeads": [
@@ -12950,7 +12961,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-11-30T13:11:42.000Z"
+  "lastUploadedAt": "2026-11-30T13:13:10.000Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
