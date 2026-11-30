@@ -7378,8 +7378,8 @@ const DEFAULT_DATA = {
       "month": 10,
       "name": "Kampala Artisan Christmas Market",
       "revenue": 1013000,
-      "qty": 16,
-      "invoices": 39
+      "qty": 39,
+      "invoices": 16
     },
     {
       "id": 11,
@@ -7387,8 +7387,8 @@ const DEFAULT_DATA = {
       "month": 10,
       "name": "Kampala Artisan Christmas Market",
       "revenue": 848000,
-      "qty": 12,
-      "invoices": 28
+      "qty": 28,
+      "invoices": 12
     },
     {
       "id": 12,
@@ -13071,7 +13071,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-11-30T13:51:22.000Z"
+  "lastUploadedAt": "2026-11-30T13:55:09.000Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
