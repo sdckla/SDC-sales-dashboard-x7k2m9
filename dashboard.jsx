@@ -62,7 +62,7 @@ const DEFAULT_DATA = {
       7071150,
       2113100,
       1694000,
-      10211000,
+      10316000,
       0
     ],
     "custom": [
@@ -368,7 +368,8 @@ const DEFAULT_DATA = {
     "x-masstockings": "SDC",
     "x-massock": "SDC",
     "cozydoll-elephant": "SDC",
-    "jerrycanbag": "SDC"
+    "jerrycanbag": "SDC",
+    "4africalion": "4Africa"
   },
   "extraChannels": [
     {
@@ -1115,7 +1116,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 20853899.97
+      "amount": 20958899.97
     },
     {
       "method": "Card",
@@ -1137,11 +1138,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1808,
-      "gross": 34713500,
-      "net": 32556349.490000002,
+      "qty": 1809,
+      "gross": 34748500,
+      "net": 32591349.490000002,
       "discount": 2157150.51,
-      "count": 938
+      "count": 937
     },
     {
       "vendor": "Apoyo",
@@ -1153,11 +1154,11 @@ const DEFAULT_DATA = {
     },
     {
       "vendor": "4Africa",
-      "qty": 49,
-      "gross": 1658000,
-      "net": 1626500,
+      "qty": 50,
+      "gross": 1728000,
+      "net": 1696500,
       "discount": 31500,
-      "count": 39
+      "count": 40
     },
     {
       "vendor": "Jerrybag",
@@ -1196,7 +1197,7 @@ const DEFAULT_DATA = {
       154000,
       173000,
       0,
-      289000,
+      359000,
       0
     ],
     "SDC": [
@@ -1210,7 +1211,7 @@ const DEFAULT_DATA = {
       5703850,
       1479800,
       1224000,
-      7876000,
+      7911000,
       0
     ],
     "Apoyo": [
@@ -1295,7 +1296,7 @@ const DEFAULT_DATA = {
     77,
     20,
     26,
-    97,
+    98,
     0
   ],
   "posMonthlyQty": [
@@ -1309,7 +1310,7 @@ const DEFAULT_DATA = {
     391,
     102,
     99,
-    510,
+    512,
     0
   ],
   "allProducts": [
@@ -4209,7 +4210,7 @@ const DEFAULT_DATA = {
         5,
         0,
         0,
-        2,
+        3,
         0
       ],
       "amount": [
@@ -4223,7 +4224,7 @@ const DEFAULT_DATA = {
         164500,
         0,
         0,
-        70000,
+        105000,
         0
       ]
     },
@@ -6675,6 +6676,37 @@ const DEFAULT_DATA = {
         120000,
         0
       ]
+    },
+    {
+      "name": "4Africa Lion",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        70000,
+        0
+      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -6750,11 +6782,11 @@ const DEFAULT_DATA = {
         "count": 0
       },
       {
-        "qty": 9,
-        "gross": 289000,
-        "net": 289000,
+        "qty": 10,
+        "gross": 359000,
+        "net": 359000,
         "discount": 0,
-        "count": 8
+        "count": 9
       },
       {
         "qty": 0,
@@ -6836,11 +6868,11 @@ const DEFAULT_DATA = {
         "count": 50
       },
       {
-        "qty": 307,
-        "gross": 7989000,
-        "net": 7876000,
+        "qty": 308,
+        "gross": 8024000,
+        "net": 7911000,
         "discount": 113000,
-        "count": 198
+        "count": 197
       },
       {
         "qty": 0,
@@ -7410,9 +7442,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 172,
-    "zeroOrOneCount": 38,
-    "lessThan5Count": 81,
+    "totalCount": 173,
+    "zeroOrOneCount": 39,
+    "lessThan5Count": 82,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -7893,8 +7925,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "SDC Apron",
-        "qty": 16,
-        "amount": 535000
+        "qty": 17,
+        "amount": 570000
       },
       {
         "name": "4Africa Small Rabbit",
@@ -8290,6 +8322,11 @@ const DEFAULT_DATA = {
         "name": "Jerrycan Bag",
         "qty": 2,
         "amount": 120000
+      },
+      {
+        "name": "4Africa Lion",
+        "qty": 1,
+        "amount": 70000
       }
     ]
   },
@@ -13071,7 +13108,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-11-30T13:55:09.000Z"
+  "lastUploadedAt": "2026-11-30T13:57:05.079Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
