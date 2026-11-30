@@ -810,11 +810,11 @@ const DEFAULT_DATA = {
       "groupId": 33,
       "month": 10,
       "customer": "Coffee at last",
-      "amount": 0,
-      "note": "balance 3,832,400",
+      "amount": 15000,
+      "note": "",
       "category": "Hotel/Restaurant",
-      "product": "colloar tshirts with logo",
-      "qty": 150
+      "product": "t-shirts with printing",
+      "qty": 1
     },
     {
       "id": 39,
@@ -859,12 +859,72 @@ const DEFAULT_DATA = {
       "category": "NGO/Institution",
       "product": "v-neck tshirts",
       "qty": 200
+    },
+    {
+      "id": 45,
+      "groupId": 38,
+      "month": 10,
+      "customer": "Samaritan Purse Int'l Relief",
+      "amount": 405000,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "t-shirts with printing",
+      "qty": 8
+    },
+    {
+      "id": 46,
+      "groupId": 38,
+      "month": 10,
+      "customer": "Samaritan Purse Int'l Relief",
+      "amount": 0,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "caps with embroidery",
+      "qty": 8
+    },
+    {
+      "id": 47,
+      "groupId": 39,
+      "month": 10,
+      "customer": "Yamasen",
+      "amount": 630000,
+      "note": "",
+      "category": "Hotel/Restaurant",
+      "product": "square pouch",
+      "qty": 62
+    },
+    {
+      "id": 48,
+      "groupId": 39,
+      "month": 10,
+      "customer": "Yamasen",
+      "amount": 0,
+      "note": "",
+      "category": "Hotel/Restaurant",
+      "product": "cup coaster",
+      "qty": 60
+    },
+    {
+      "id": 49,
+      "groupId": 40,
+      "month": 10,
+      "customer": "ISP in Africa",
+      "amount": 748000,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "t-shirts with printing",
+      "qty": 22
     }
   ],
   "customLeads": [
-    "AIM: 100 shoppers bag",
+    "AIM: 100 shoppers bag (delivery done / 1M)",
     "Missionary Mr. Kim: 100 collar t-shirts+34 takwondobok",
-    "Coffee at last: round neck t-shirts / apron"
+    "Fontis: 120 chair cover",
+    "K-embassy: 100 shoppers bag, 5 gloria bag, 3 elepant bag, 49 pouches (delivery done / 3.1M)",
+    "K-embassy: 100 book bags, 60 tshirts with logo printing",
+    "K-abic: 50 shoppers bag with logo attachment",
+    "The better world: 24 apoyo sports bag, 90 basic shoulder bag",
+    "Good people Kenya: 300 custom key rings"
   ],
   "dowStats": [
     {
@@ -12890,7 +12950,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-11-30T08:31:31.159Z"
+  "lastUploadedAt": "2026-11-30T13:11:42.000Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
