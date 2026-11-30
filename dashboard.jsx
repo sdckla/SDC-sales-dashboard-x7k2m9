@@ -7371,6 +7371,42 @@ const DEFAULT_DATA = {
       "revenue": 332000,
       "qty": 18,
       "invoices": 12
+    },
+    {
+      "id": 10,
+      "date": "2026-11-14",
+      "month": 10,
+      "name": "Kampala Artisan Christmas Market",
+      "revenue": 1013000,
+      "qty": 16,
+      "invoices": 39
+    },
+    {
+      "id": 11,
+      "date": "2026-11-15",
+      "month": 10,
+      "name": "Kampala Artisan Christmas Market",
+      "revenue": 848000,
+      "qty": 12,
+      "invoices": 28
+    },
+    {
+      "id": 12,
+      "date": "2026-11-21",
+      "month": 10,
+      "name": "French Christmas Market",
+      "revenue": 1074000,
+      "qty": 34,
+      "invoices": 8
+    },
+    {
+      "id": 13,
+      "date": "2026-11-29",
+      "month": 10,
+      "name": "Southside Christmas Market",
+      "revenue": 550000,
+      "qty": 15,
+      "invoices": 10
     }
   ],
   "productPerformance": {
@@ -13035,7 +13071,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-11-30T13:34:53.677Z"
+  "lastUploadedAt": "2026-11-30T13:51:22.000Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
