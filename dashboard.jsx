@@ -928,6 +928,83 @@ const DEFAULT_DATA = {
       "category": "Hotel/Restaurant",
       "product": "t-shirts with printing",
       "qty": 1
+    },
+    {
+      "id": 51,
+      "groupId": 42,
+      "month": 10,
+      "customer": "Korea Embassy",
+      "amount": 3133500,
+      "note": "",
+      "category": "Government Office",
+      "product": "shoppers bag",
+      "qty": 100
+    },
+    {
+      "id": 52,
+      "groupId": 42,
+      "month": 10,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "men's 3, classic wallet 2",
+      "category": "Government Office",
+      "product": "wallet",
+      "qty": 5
+    },
+    {
+      "id": 53,
+      "groupId": 42,
+      "month": 10,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "",
+      "category": "Government Office",
+      "product": "make up pouch",
+      "qty": 20
+    },
+    {
+      "id": 54,
+      "groupId": 42,
+      "month": 10,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "",
+      "category": "Government Office",
+      "product": "basic pouch",
+      "qty": 20
+    },
+    {
+      "id": 55,
+      "groupId": 42,
+      "month": 10,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "",
+      "category": "Government Office",
+      "product": "Apoyo card pouch",
+      "qty": 4
+    },
+    {
+      "id": 56,
+      "groupId": 42,
+      "month": 10,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "",
+      "category": "Government Office",
+      "product": "gloria bag",
+      "qty": 5
+    },
+    {
+      "id": 57,
+      "groupId": 42,
+      "month": 10,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "",
+      "category": "Government Office",
+      "product": "elephant bag",
+      "qty": 3
     }
   ],
   "customLeads": [
@@ -13108,7 +13185,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-01T07:29:27.818Z"
+  "lastUploadedAt": "2026-12-01T07:33:02.000Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
