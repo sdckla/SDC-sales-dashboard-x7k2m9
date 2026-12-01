@@ -1014,7 +1014,8 @@ const DEFAULT_DATA = {
     "K-abic: 50 shoppers bag with logo attachment",
     "The better world: 24 apoyo sports bag, 90 basic shoulder bag",
     "Good people Kenya: 300 custom key rings"
-  ],  "dowStats": [
+  ],
+  "dowStats": [
     {
       "day": "Mon",
       "visits": 88,
@@ -13182,7 +13183,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-01T07:35:36.000Z"
+  "lastUploadedAt": "2026-12-01T09:56:42.056Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
