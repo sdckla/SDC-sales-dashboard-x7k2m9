@@ -62,7 +62,7 @@ const DEFAULT_DATA = {
       7071150,
       2113100,
       1694000,
-      10388500,
+      10393500,
       0
     ],
     "custom": [
@@ -161,7 +161,7 @@ const DEFAULT_DATA = {
     108,
     37,
     51,
-    116,
+    119,
     0
   ],
   "contacts": [
@@ -1042,7 +1042,7 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Fri",
-      "visits": 97,
+      "visits": 100,
       "contacts": 32,
       "revenue": 6429500
     },
@@ -1056,7 +1056,7 @@ const DEFAULT_DATA = {
       "day": "Sun",
       "visits": 114,
       "contacts": 29,
-      "revenue": 6072700
+      "revenue": 6022700
     }
   ],
   "visitorOrigin": [
@@ -1066,7 +1066,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Korea",
-      "count": 84
+      "count": 85
     },
     {
       "origin": "USA",
@@ -1078,7 +1078,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "France",
-      "count": 14
+      "count": 15
     },
     {
       "origin": "Italy",
@@ -1113,7 +1113,7 @@ const DEFAULT_DATA = {
     {
       "keyword": "market",
       "label": "Market/Event",
-      "count": 55
+      "count": 59
     },
     {
       "keyword": "training",
@@ -1191,7 +1191,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 21031399.97
+      "amount": 21036399.97
     },
     {
       "method": "Card",
@@ -1213,11 +1213,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1810,
-      "gross": 34751000,
-      "net": 32593849.490000002,
+      "qty": 1811,
+      "gross": 34756000,
+      "net": 32598849.490000002,
       "discount": 2157150.51,
-      "count": 938
+      "count": 939
     },
     {
       "vendor": "Apoyo",
@@ -1286,7 +1286,7 @@ const DEFAULT_DATA = {
       5703850,
       1479800,
       1224000,
-      7913500,
+      7918500,
       0
     ],
     "Apoyo": [
@@ -1385,7 +1385,7 @@ const DEFAULT_DATA = {
     391,
     102,
     99,
-    525,
+    526,
     0
   ],
   "allProducts": [
@@ -2053,7 +2053,7 @@ const DEFAULT_DATA = {
         0,
         1,
         0,
-        0,
+        1,
         0
       ],
       "amount": [
@@ -2067,7 +2067,7 @@ const DEFAULT_DATA = {
         0,
         70000,
         0,
-        0,
+        70000,
         0
       ]
     },
@@ -6300,7 +6300,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        3,
+        4,
         0
       ],
       "amount": [
@@ -6314,7 +6314,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        170000,
+        240000,
         0
       ]
     },
@@ -6517,7 +6517,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        3,
+        4,
         0
       ],
       "amount": [
@@ -6531,7 +6531,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        15000,
+        20000,
         0
       ]
     },
@@ -6691,37 +6691,6 @@ const DEFAULT_DATA = {
       ]
     },
     {
-      "name": "Cozy Doll-Elephant",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        70000,
-        0
-      ]
-    },
-    {
       "name": "Jerrycan Bag",
       "qty": [
         0,
@@ -6749,37 +6718,6 @@ const DEFAULT_DATA = {
         0,
         0,
         120000,
-        0
-      ]
-    },
-    {
-      "name": "4Africa Lion",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        70000,
         0
       ]
     }
@@ -6943,11 +6881,11 @@ const DEFAULT_DATA = {
         "count": 50
       },
       {
-        "qty": 309,
-        "gross": 8026500,
-        "net": 7913500,
+        "qty": 310,
+        "gross": 8031500,
+        "net": 7918500,
         "discount": 113000,
-        "count": 198
+        "count": 199
       },
       {
         "qty": 0,
@@ -7390,12 +7328,12 @@ const DEFAULT_DATA = {
   },
   "operationStats": {
     "operatingDays": 334,
-    "zeroVisitDays": 100,
-    "zeroVisitPct": 0.2994011976047904,
+    "zeroVisitDays": 99,
+    "zeroVisitPct": 0.2964071856287425,
     "zeroSalesDays": 138,
     "zeroSalesPct": 0.41317365269461076,
-    "top5Concentration": 0.1694229016422278,
-    "totalRevenue": 46902750
+    "top5Concentration": 0.16960370522541365,
+    "totalRevenue": 46852750
   },
   "marketEvents": [
     {
@@ -7517,9 +7455,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 173,
-    "zeroOrOneCount": 39,
-    "lessThan5Count": 82,
+    "totalCount": 171,
+    "zeroOrOneCount": 37,
+    "lessThan5Count": 80,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -7645,8 +7583,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "4Africa Lion Crochet",
-        "qty": 2,
-        "amount": 140000
+        "qty": 3,
+        "amount": 210000
       },
       {
         "name": "Leaf Keyring",
@@ -8325,8 +8263,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Cozy Dolly Elephant",
-        "qty": 3,
-        "amount": 170000
+        "qty": 4,
+        "amount": 240000
       },
       {
         "name": "Cozy Dolly Pig",
@@ -8360,8 +8298,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Santa Hat (X-Mas)",
-        "qty": 3,
-        "amount": 15000
+        "qty": 4,
+        "amount": 20000
       },
       {
         "name": "4Africa Snake",
@@ -8389,19 +8327,9 @@ const DEFAULT_DATA = {
         "amount": 7000
       },
       {
-        "name": "Cozy Doll-Elephant",
-        "qty": 1,
-        "amount": 70000
-      },
-      {
         "name": "Jerrycan Bag",
         "qty": 2,
         "amount": 120000
-      },
-      {
-        "name": "4Africa Lion",
-        "qty": 1,
-        "amount": 70000
       }
     ]
   },
@@ -13183,7 +13111,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-01T09:56:42.056Z"
+  "lastUploadedAt": "2026-12-01T16:11:21.814Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
