@@ -76,7 +76,7 @@ const DEFAULT_DATA = {
       2348500,
       8692250,
       8102500,
-      1798000,
+      4931500,
       0
     ],
     "apoyo": [
@@ -161,7 +161,7 @@ const DEFAULT_DATA = {
     108,
     37,
     51,
-    105,
+    116,
     0
   ],
   "contacts": [
@@ -189,7 +189,7 @@ const DEFAULT_DATA = {
     161,
     82,
     53,
-    204,
+    237,
     0
   ],
   "monthlyGoalUSD": 1500,
@@ -943,9 +943,9 @@ const DEFAULT_DATA = {
   "dowStats": [
     {
       "day": "Mon",
-      "visits": 84,
+      "visits": 88,
       "contacts": 33,
-      "revenue": 3198650
+      "revenue": 3276150
     },
     {
       "day": "Tue",
@@ -969,19 +969,19 @@ const DEFAULT_DATA = {
       "day": "Fri",
       "visits": 97,
       "contacts": 32,
-      "revenue": 6257500
+      "revenue": 6429500
     },
     {
       "day": "Sat",
-      "visits": 347,
+      "visits": 352,
       "contacts": 91,
-      "revenue": 12924800
+      "revenue": 13033800
     },
     {
       "day": "Sun",
-      "visits": 112,
+      "visits": 114,
       "contacts": 29,
-      "revenue": 5299700
+      "revenue": 6072700
     }
   ],
   "visitorOrigin": [
@@ -991,7 +991,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Korea",
-      "count": 82
+      "count": 84
     },
     {
       "origin": "USA",
@@ -1007,7 +1007,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Italy",
-      "count": 11
+      "count": 12
     },
     {
       "origin": "China",
@@ -1038,7 +1038,7 @@ const DEFAULT_DATA = {
     {
       "keyword": "market",
       "label": "Market/Event",
-      "count": 54
+      "count": 55
     },
     {
       "keyword": "training",
@@ -7314,13 +7314,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 330,
-    "zeroVisitDays": 99,
-    "zeroVisitPct": 0.3,
+    "operatingDays": 334,
+    "zeroVisitDays": 100,
+    "zeroVisitPct": 0.2994011976047904,
     "zeroSalesDays": 138,
-    "zeroSalesPct": 0.41818181818181815,
-    "top5Concentration": 0.17361116421334352,
-    "totalRevenue": 45771250
+    "zeroSalesPct": 0.41317365269461076,
+    "top5Concentration": 0.1694229016422278,
+    "totalRevenue": 46902750
   },
   "marketEvents": [
     {
@@ -13108,7 +13108,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-11-30T15:40:35.035Z"
+  "lastUploadedAt": "2026-12-01T07:29:27.818Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
