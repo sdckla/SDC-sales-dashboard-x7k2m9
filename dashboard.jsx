@@ -1008,16 +1008,13 @@ const DEFAULT_DATA = {
     }
   ],
   "customLeads": [
-    "AIM: 100 shoppers bag (delivery done / 1M)",
-    "Missionary Mr. Kim: 100 collar t-shirts+34 takwondobok",
+    "Missionary Mr. Kim: 112 collar t-shirts",
     "Fontis: 120 chair cover",
-    "K-embassy: 100 shoppers bag, 5 gloria bag, 3 elepant bag, 49 pouches (delivery done / 3.1M)",
     "K-embassy: 100 book bags, 60 tshirts with logo printing",
     "K-abic: 50 shoppers bag with logo attachment",
     "The better world: 24 apoyo sports bag, 90 basic shoulder bag",
     "Good people Kenya: 300 custom key rings"
-  ],
-  "dowStats": [
+  ],  "dowStats": [
     {
       "day": "Mon",
       "visits": 88,
@@ -13185,7 +13182,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-01T07:33:02.000Z"
+  "lastUploadedAt": "2026-12-01T07:35:36.000Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
