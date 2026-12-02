@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      0
+      20000
     ],
     "custom": [
       0,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    0
+    1
   ],
   "contacts": [
     26,
@@ -176,7 +176,7 @@ const DEFAULT_DATA = {
     12,
     24,
     25,
-    0
+    1
   ],
   "sold": [
     77,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    0
+    1
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1030,9 +1030,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Wed",
-      "visits": 99,
-      "contacts": 30,
-      "revenue": 5525000
+      "visits": 100,
+      "contacts": 31,
+      "revenue": 5545000
     },
     {
       "day": "Thu",
@@ -1062,7 +1062,7 @@ const DEFAULT_DATA = {
   "visitorOrigin": [
     {
       "origin": "Uganda",
-      "count": 90
+      "count": 91
     },
     {
       "origin": "Korea",
@@ -1179,8 +1179,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "Pot Gloves",
-      "qty": 115,
-      "amount": 1033000
+      "qty": 117,
+      "amount": 1053000
     },
     {
       "name": "Turtle (L)",
@@ -1199,7 +1199,7 @@ const DEFAULT_DATA = {
     },
     {
       "method": "MTN Mobile Money",
-      "amount": 7195550
+      "amount": 7215550
     },
     {
       "method": "Airtel Mobile Money",
@@ -1213,11 +1213,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1811,
-      "gross": 34756000,
-      "net": 32598849.490000002,
+      "qty": 1813,
+      "gross": 34776000,
+      "net": 32618849.490000002,
       "discount": 2157150.51,
-      "count": 939
+      "count": 940
     },
     {
       "vendor": "Apoyo",
@@ -1287,7 +1287,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      0
+      20000
     ],
     "Apoyo": [
       212000,
@@ -1372,7 +1372,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    0
+    1
   ],
   "posMonthlyQty": [
     77,
@@ -1386,7 +1386,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    0
+    2
   ],
   "allProducts": [
     {
@@ -3046,7 +3046,7 @@ const DEFAULT_DATA = {
         0,
         1,
         10,
-        0
+        2
       ],
       "amount": [
         0,
@@ -3060,7 +3060,7 @@ const DEFAULT_DATA = {
         0,
         10000,
         100000,
-        0
+        20000
       ]
     },
     {
@@ -6888,11 +6888,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 0,
-        "gross": 0,
-        "net": 0,
+        "qty": 2,
+        "gross": 20000,
+        "net": 20000,
         "discount": 0,
-        "count": 0
+        "count": 1
       }
     ],
     "Apoyo": [
@@ -7327,13 +7327,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 334,
-    "zeroVisitDays": 99,
-    "zeroVisitPct": 0.2964071856287425,
-    "zeroSalesDays": 138,
-    "zeroSalesPct": 0.41317365269461076,
-    "top5Concentration": 0.16960370522541365,
-    "totalRevenue": 46852750
+    "operatingDays": 336,
+    "zeroVisitDays": 100,
+    "zeroVisitPct": 0.2976190476190476,
+    "zeroSalesDays": 139,
+    "zeroSalesPct": 0.41369047619047616,
+    "top5Concentration": 0.1695313375042002,
+    "totalRevenue": 46872750
   },
   "marketEvents": [
     {
@@ -7743,8 +7743,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Pot Gloves",
-        "qty": 115,
-        "amount": 1033000
+        "qty": 117,
+        "amount": 1053000
       },
       {
         "name": "Original bag (S)",
@@ -13111,7 +13111,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-01T20:59:17.531Z"
+  "lastUploadedAt": "2026-12-02T16:48:42.125Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
