@@ -128,7 +128,7 @@ async function main() {
   execSync(`node "${path.join(__dirname, "extract-engine.js")}" "${DASHBOARD_JSX}" "${ENGINE_MJS}"`, { stdio: "inherit" });
 
   const engine = await import(`${ENGINE_MJS}?t=${Date.now()}`); // 캐시 무시
-  const { DEFAULT_DATA, processExcelFiles, mergeMonthlySeries, mergeMonthlyByKeyMap, mergeVendorMonthlyDetail, extractYearFields, CHANNEL_KEYS, EXTRA_CHANNEL_COLORS, mergeRecordsByMonth, MONTH_CODES, findMonthHeaderRow, parseMemoOrderLine, MEMO_LEAD_PREFIX_RE } = engine;
+  const { DEFAULT_DATA, processExcelFiles, mergeMonthlySeries, mergeMonthlyByKeyMap, mergeVendorMonthly, mergeVendorMonthlyDetail, extractYearFields, CHANNEL_KEYS, EXTRA_CHANNEL_COLORS, mergeRecordsByMonth, MONTH_CODES, findMonthHeaderRow, parseMemoOrderLine, MEMO_LEAD_PREFIX_RE } = engine;
 
   log("2/5 구글 시트에서 최신 데이터 내려받는 중...");
   const { fetchSheetsAsExcelFiles, fetchCustomOrderMemoGrid } = await import("./fetchSheets.js");
@@ -207,7 +207,7 @@ async function main() {
         });
         mergedFields.channels = mergedChannels;
       }
-      if (b.fields.vendorMonthly) mergedFields.vendorMonthly = mergeMonthlyByKeyMap(nextTop.vendorMonthly, b.fields.vendorMonthly);
+      if (b.fields.vendorMonthly) mergedFields.vendorMonthly = mergeVendorMonthly(nextTop.vendorMonthly, b.fields.vendorMonthly);
       if (b.fields.vendorMonthlyDetail) mergedFields.vendorMonthlyDetail = mergeVendorMonthlyDetail(nextTop.vendorMonthlyDetail, b.fields.vendorMonthlyDetail);
       if (b.fields.itemVendorMap) mergedFields.itemVendorMap = { ...(nextTop.itemVendorMap || {}), ...b.fields.itemVendorMap };
       if (b.fields.posMonthlyQty) mergedFields.posMonthlyQty = mergeMonthlySeries(nextTop.posMonthlyQty, b.fields.posMonthlyQty);

@@ -86,7 +86,7 @@ const EXTRA_CHANNEL_COLORS = [COLORS.plum, "#8AA0A8", "#B4623E", "#5B7A9C", "#9C
 export {
   DEFAULT_DATA, CHANNEL_KEYS, CHANNEL_META, REVENUE_KEYS, GIFTSHOP_KEYS,
   YEAR_FIELD_KEYS, EXTRA_CHANNEL_COLORS,
-  processExcelFiles, mergeWithDefaults, mergeMonthlySeries, mergeMonthlyByKeyMap,
+  processExcelFiles, mergeWithDefaults, mergeMonthlySeries, mergeMonthlyByKeyMap, mergeVendorMonthly,
   mergeVendorMonthlyDetail, extractYearFields, normalizeCustomOrder, normalizeMarketEvent,
   mergeRecordsByMonth, MONTH_CODES, findMonthHeaderRow, parseMemoOrderLine, MEMO_LEAD_PREFIX_RE,
 };

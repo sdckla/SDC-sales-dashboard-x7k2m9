@@ -1342,7 +1342,7 @@ const DEFAULT_DATA = {
       0,
       0,
       0,
-      10000,
+      0,
       0
     ],
     "Yakana": [
@@ -1352,7 +1352,7 @@ const DEFAULT_DATA = {
       0,
       0,
       0,
-      120000,
+      0,
       0,
       0,
       0,
@@ -7225,11 +7225,11 @@ const DEFAULT_DATA = {
         "count": 0
       },
       {
-        "qty": 2,
-        "gross": 16000,
-        "net": 10000,
-        "discount": 6000,
-        "count": 2
+        "qty": 0,
+        "gross": 0,
+        "net": 0,
+        "discount": 0,
+        "count": 0
       },
       {
         "qty": 0,
@@ -7283,11 +7283,11 @@ const DEFAULT_DATA = {
         "count": 0
       },
       {
-        "qty": 2,
-        "gross": 120000,
-        "net": 120000,
+        "qty": 0,
+        "gross": 0,
+        "net": 0,
         "discount": 0,
-        "count": 2
+        "count": 0
       },
       {
         "qty": 0,
@@ -14342,22 +14342,38 @@ function mergeMonthlyByKeyMap(oldObj, newObj) {
   return result;
 }
 
+// vendorMonthly(업체별 월 순매출)용: 새 데이터에 판매가 있는 달은 모든 업체를 새 값으로 교체
+function mergeVendorMonthly(oldObj, newObj) {
+  const old = oldObj || {};
+  const neu = newObj || {};
+  const covered = MONTH_LABELS.map((_, i) => Object.values(neu).some((arr) => Array.isArray(arr) && Number(arr[i]) > 0));
+  const result = {};
+  new Set([...Object.keys(old), ...Object.keys(neu)]).forEach((v) => {
+    result[v] = MONTH_LABELS.map((_, i) => (covered[i] ? Number((neu[v] || [])[i]) || 0 : Number((old[v] || [])[i]) || 0));
+  });
+  return result;
+}
 // vendorMonthlyDetail은 {qty,gross,net,discount,count} 객체가 달마다 들어있는 구조라
 // 위 mergeMonthlySeries로는 못 다뤄서, 달 단위로 "새 값이 있으면(qty나 net가 0보다 크면) 새 값,
 // 아니면 기존 값 유지" 방식으로 따로 병합
 function mergeVendorMonthlyDetail(oldDetail, newDetail) {
   const old = oldDetail || {};
   const neu = newDetail || {};
+  const ZERO = { qty: 0, gross: 0, net: 0, discount: 0, count: 0 };
+  // 새 POS 데이터에 판매가 하나라도 있는 달 = "이번에 다시 읽어온 달". 그런 달은 모든 vendor를
+  // 새 값으로 통째로 교체함 (새 데이터에 없는 vendor/0인 달도 0으로 반영 -- 시트에서 Category를
+  // 정정해 판매가 다른 vendor로 옮겨간 경우 예전 값이 남아 있지 않도록).
+  const covered = MONTH_LABELS.map((_, i) =>
+    Object.values(neu).some((arr) => Array.isArray(arr) && arr[i] && (arr[i].qty > 0 || arr[i].net > 0))
+  );
   const result = {};
   new Set([...Object.keys(old), ...Object.keys(neu)]).forEach((vendor) => {
     const oldArr = old[vendor];
     const newArr = neu[vendor];
-    if (!Array.isArray(newArr)) { result[vendor] = oldArr; return; }
-    if (!Array.isArray(oldArr)) { result[vendor] = newArr; return; }
     result[vendor] = MONTH_LABELS.map((_, i) => {
-      const nv = newArr[i] || { qty: 0, gross: 0, net: 0, discount: 0, count: 0 };
-      const ov = oldArr[i] || { qty: 0, gross: 0, net: 0, discount: 0, count: 0 };
-      return (nv.qty > 0 || nv.net > 0) ? nv : ov;
+      const nv = (Array.isArray(newArr) && newArr[i]) || ZERO;
+      const ov = (Array.isArray(oldArr) && oldArr[i]) || ZERO;
+      return covered[i] ? nv : ov;
     });
   });
   return result;
@@ -14574,7 +14590,7 @@ export default function Dashboard() {
               });
               mergedFields.channels = mergedChannels;
             }
-            if (b.fields.vendorMonthly) mergedFields.vendorMonthly = mergeMonthlyByKeyMap(nextTop.vendorMonthly, b.fields.vendorMonthly);
+            if (b.fields.vendorMonthly) mergedFields.vendorMonthly = mergeVendorMonthly(nextTop.vendorMonthly, b.fields.vendorMonthly);
             if (b.fields.vendorMonthlyDetail) mergedFields.vendorMonthlyDetail = mergeVendorMonthlyDetail(nextTop.vendorMonthlyDetail, b.fields.vendorMonthlyDetail);
             if (b.fields.itemVendorMap) mergedFields.itemVendorMap = { ...(nextTop.itemVendorMap || {}), ...b.fields.itemVendorMap };
             if (b.fields.posMonthlyQty) mergedFields.posMonthlyQty = mergeMonthlySeries(nextTop.posMonthlyQty, b.fields.posMonthlyQty);
