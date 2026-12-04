@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      20000
+      115000
     ],
     "custom": [
       0,
@@ -77,7 +77,7 @@ const DEFAULT_DATA = {
       8692250,
       8102500,
       4931500,
-      0
+      125000
     ],
     "apoyo": [
       212000,
@@ -176,7 +176,7 @@ const DEFAULT_DATA = {
     12,
     24,
     25,
-    1
+    5
   ],
   "sold": [
     77,
@@ -369,7 +369,10 @@ const DEFAULT_DATA = {
     "x-massock": "SDC",
     "cozydoll-elephant": "SDC",
     "jerrycanbag": "SDC",
-    "4africalion": "4Africa"
+    "4africalion": "4Africa",
+    "whale": "SDC",
+    "seahorse": "SDC",
+    "turtle": "SDC"
   },
   "extraChannels": [
     {
@@ -1043,7 +1046,7 @@ const DEFAULT_DATA = {
     {
       "day": "Fri",
       "visits": 100,
-      "contacts": 32,
+      "contacts": 36,
       "revenue": 6429500
     },
     {
@@ -1154,8 +1157,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "Book bag V2",
-      "qty": 57,
-      "amount": 1367000
+      "qty": 58,
+      "amount": 1397000
     },
     {
       "name": "Kitenge Reflector",
@@ -1199,7 +1202,7 @@ const DEFAULT_DATA = {
     },
     {
       "method": "MTN Mobile Money",
-      "amount": 7215550
+      "amount": 7310550
     },
     {
       "method": "Airtel Mobile Money",
@@ -1213,11 +1216,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1813,
-      "gross": 34776000,
-      "net": 32618849.490000002,
+      "qty": 1817,
+      "gross": 34871000,
+      "net": 32713849.490000002,
       "discount": 2157150.51,
-      "count": 940
+      "count": 944
     },
     {
       "vendor": "Apoyo",
@@ -1287,7 +1290,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      20000
+      115000
     ],
     "Apoyo": [
       212000,
@@ -1372,7 +1375,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    1
+    2
   ],
   "posMonthlyQty": [
     77,
@@ -1386,7 +1389,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    2
+    6
   ],
   "allProducts": [
     {
@@ -3697,7 +3700,7 @@ const DEFAULT_DATA = {
         2,
         4,
         18,
-        0
+        1
       ],
       "amount": [
         0,
@@ -3711,7 +3714,7 @@ const DEFAULT_DATA = {
         50000,
         100000,
         450000,
-        0
+        30000
       ]
     },
     {
@@ -6720,6 +6723,99 @@ const DEFAULT_DATA = {
         120000,
         0
       ]
+    },
+    {
+      "name": "whale",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20000
+      ]
+    },
+    {
+      "name": "seahorse",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15000
+      ]
+    },
+    {
+      "name": "Turtle",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        30000
+      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -6888,11 +6984,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 2,
-        "gross": 20000,
-        "net": 20000,
+        "qty": 6,
+        "gross": 115000,
+        "net": 115000,
         "discount": 0,
-        "count": 1
+        "count": 5
       }
     ],
     "Apoyo": [
@@ -7455,9 +7551,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 171,
-    "zeroOrOneCount": 37,
-    "lessThan5Count": 80,
+    "totalCount": 174,
+    "zeroOrOneCount": 40,
+    "lessThan5Count": 83,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -7848,8 +7944,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Book bag V2",
-        "qty": 57,
-        "amount": 1367000
+        "qty": 58,
+        "amount": 1397000
       },
       {
         "name": "Seahorse (S)",
@@ -8330,6 +8426,21 @@ const DEFAULT_DATA = {
         "name": "Jerrycan Bag",
         "qty": 2,
         "amount": 120000
+      },
+      {
+        "name": "whale",
+        "qty": 1,
+        "amount": 20000
+      },
+      {
+        "name": "seahorse",
+        "qty": 1,
+        "amount": 15000
+      },
+      {
+        "name": "Turtle",
+        "qty": 1,
+        "amount": 30000
       }
     ]
   },
@@ -13111,7 +13222,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-04T04:13:43.453Z"
+  "lastUploadedAt": "2026-12-04T10:39:56.947Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
