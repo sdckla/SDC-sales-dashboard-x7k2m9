@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      115000
+      118000
     ],
     "custom": [
       0,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    1
+    3
   ],
   "contacts": [
     26,
@@ -176,7 +176,7 @@ const DEFAULT_DATA = {
     12,
     24,
     25,
-    5
+    1
   ],
   "sold": [
     77,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    1
+    2
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1045,9 +1045,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Fri",
-      "visits": 100,
-      "contacts": 36,
-      "revenue": 6429500
+      "visits": 102,
+      "contacts": 32,
+      "revenue": 6527500
     },
     {
       "day": "Sat",
@@ -1065,7 +1065,7 @@ const DEFAULT_DATA = {
   "visitorOrigin": [
     {
       "origin": "Uganda",
-      "count": 91
+      "count": 92
     },
     {
       "origin": "Korea",
@@ -1116,7 +1116,7 @@ const DEFAULT_DATA = {
     {
       "keyword": "market",
       "label": "Market/Event",
-      "count": 59
+      "count": 60
     },
     {
       "keyword": "training",
@@ -1194,7 +1194,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 21036399.97
+      "amount": 21039399.97
     },
     {
       "method": "Card",
@@ -1256,11 +1256,11 @@ const DEFAULT_DATA = {
     },
     {
       "vendor": "others",
-      "qty": 27,
-      "gross": 81000,
-      "net": 81000,
+      "qty": 28,
+      "gross": 84000,
+      "net": 84000,
       "discount": 0,
-      "count": 15
+      "count": 16
     }
   ],
   "vendorMonthly": {
@@ -1332,7 +1332,7 @@ const DEFAULT_DATA = {
       12000,
       0,
       12000,
-      0
+      3000
     ],
     "STAR": [
       0,
@@ -1375,7 +1375,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    2
+    3
   ],
   "posMonthlyQty": [
     77,
@@ -1389,7 +1389,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    6
+    7
   ],
   "allProducts": [
     {
@@ -2460,7 +2460,7 @@ const DEFAULT_DATA = {
         4,
         0,
         1,
-        0
+        1
       ],
       "amount": [
         3000,
@@ -2474,7 +2474,7 @@ const DEFAULT_DATA = {
         12000,
         0,
         3000,
-        0
+        3000
       ]
     },
     {
@@ -7242,11 +7242,11 @@ const DEFAULT_DATA = {
         "count": 2
       },
       {
-        "qty": 0,
-        "gross": 0,
-        "net": 0,
+        "qty": 1,
+        "gross": 3000,
+        "net": 3000,
         "discount": 0,
-        "count": 0
+        "count": 1
       }
     ],
     "STAR": [
@@ -7423,13 +7423,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 336,
-    "zeroVisitDays": 100,
-    "zeroVisitPct": 0.2976190476190476,
-    "zeroSalesDays": 139,
-    "zeroSalesPct": 0.41369047619047616,
-    "top5Concentration": 0.1695313375042002,
-    "totalRevenue": 46872750
+    "operatingDays": 338,
+    "zeroVisitDays": 101,
+    "zeroVisitPct": 0.2988165680473373,
+    "zeroSalesDays": 140,
+    "zeroSalesPct": 0.41420118343195267,
+    "top5Concentration": 0.1691776265015994,
+    "totalRevenue": 46970750
   },
   "marketEvents": [
     {
@@ -7744,8 +7744,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Plastic Fish",
-        "qty": 24,
-        "amount": 72000
+        "qty": 25,
+        "amount": 75000
       },
       {
         "name": "Basic Pouch",
@@ -13222,7 +13222,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-04T10:39:56.947Z"
+  "lastUploadedAt": "2026-12-05T02:55:24.217Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
