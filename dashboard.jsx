@@ -1078,7 +1078,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Germany",
-      "count": 17
+      "count": 18
     },
     {
       "origin": "France",
@@ -1117,7 +1117,7 @@ const DEFAULT_DATA = {
     {
       "keyword": "market",
       "label": "Market/Event",
-      "count": 61
+      "count": 64
     },
     {
       "keyword": "training",
@@ -13295,7 +13295,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-06T14:18:28.456Z"
+  "lastUploadedAt": "2026-12-07T02:34:01.322Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
