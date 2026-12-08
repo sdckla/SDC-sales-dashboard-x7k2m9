@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      2937000
+      3077000
     ],
     "custom": [
       0,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    15
+    17
   ],
   "contacts": [
     26,
@@ -176,7 +176,7 @@ const DEFAULT_DATA = {
     12,
     24,
     25,
-    1
+    2
   ],
   "sold": [
     77,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    2
+    3
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1022,9 +1022,9 @@ const DEFAULT_DATA = {
   "dowStats": [
     {
       "day": "Mon",
-      "visits": 88,
-      "contacts": 33,
-      "revenue": 3276150
+      "visits": 90,
+      "contacts": 34,
+      "revenue": 3446150
     },
     {
       "day": "Tue",
@@ -1070,7 +1070,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Korea",
-      "count": 86
+      "count": 87
     },
     {
       "origin": "USA",
@@ -1104,7 +1104,7 @@ const DEFAULT_DATA = {
   "visitorType": [
     {
       "type": "Returning / Loyal Customers",
-      "count": 82,
+      "count": 83,
       "color": "#2F6E68"
     },
     {
@@ -1195,7 +1195,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 22882399.97
+      "amount": 23022399.97
     },
     {
       "method": "Card",
@@ -1217,11 +1217,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1896,
-      "gross": 37257000,
-      "net": 34893849.49,
+      "qty": 1898,
+      "gross": 37397000,
+      "net": 35033849.49,
       "discount": 2363150.51,
-      "count": 990
+      "count": 991
     },
     {
       "vendor": "Apoyo",
@@ -1291,7 +1291,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      2295000
+      2435000
     ],
     "Apoyo": [
       212000,
@@ -1376,7 +1376,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    31
+    32
   ],
   "posMonthlyQty": [
     77,
@@ -1390,7 +1390,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    144
+    146
   ],
   "allProducts": [
     {
@@ -6305,7 +6305,7 @@ const DEFAULT_DATA = {
         0,
         0,
         4,
-        2
+        4
       ],
       "amount": [
         0,
@@ -6319,7 +6319,7 @@ const DEFAULT_DATA = {
         0,
         0,
         240000,
-        140000
+        280000
       ]
     },
     {
@@ -6491,7 +6491,7 @@ const DEFAULT_DATA = {
         0,
         0,
         2,
-        0
+        2
       ],
       "amount": [
         0,
@@ -6505,7 +6505,7 @@ const DEFAULT_DATA = {
         0,
         0,
         10000,
-        0
+        10000
       ]
     },
     {
@@ -6801,7 +6801,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        4
+        2
       ],
       "amount": [
         0,
@@ -6815,7 +6815,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        20000
+        10000
       ]
     },
     {
@@ -7047,11 +7047,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 85,
-        "gross": 2501000,
-        "net": 2295000,
+        "qty": 87,
+        "gross": 2641000,
+        "net": 2435000,
         "discount": 206000,
-        "count": 51
+        "count": 52
       }
     ],
     "Apoyo": [
@@ -7486,13 +7486,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 340,
+    "operatingDays": 341,
     "zeroVisitDays": 101,
-    "zeroVisitPct": 0.29705882352941176,
+    "zeroVisitPct": 0.2961876832844575,
     "zeroSalesDays": 142,
-    "zeroSalesPct": 0.4176470588235294,
-    "top5Concentration": 0.1691776265015994,
-    "totalRevenue": 46970750
+    "zeroSalesPct": 0.41642228739002934,
+    "top5Concentration": 0.16856753445797956,
+    "totalRevenue": 47140750
   },
   "marketEvents": [
     {
@@ -8422,8 +8422,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Cozy Dolly Elephant",
-        "qty": 6,
-        "amount": 380000
+        "qty": 8,
+        "amount": 520000
       },
       {
         "name": "Cozy Dolly Pig",
@@ -8452,8 +8452,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Bowtie X-Mas ornamanet",
-        "qty": 2,
-        "amount": 10000
+        "qty": 4,
+        "amount": 20000
       },
       {
         "name": "Santa Hat (X-Mas)",
@@ -8502,8 +8502,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "x-mas Angle",
-        "qty": 4,
-        "amount": 20000
+        "qty": 2,
+        "amount": 10000
       },
       {
         "name": "X-mas Snowman",
@@ -13295,7 +13295,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-07T13:18:38.955Z"
+  "lastUploadedAt": "2026-12-08T07:07:31.819Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
