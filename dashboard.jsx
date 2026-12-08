@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      6049000
+      6449000
     ],
     "custom": [
       0,
@@ -1149,8 +1149,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "T-shirt",
-      "qty": 111,
-      "amount": 2998750
+      "qty": 113,
+      "amount": 3068750
     },
     {
       "name": "Casual bag",
@@ -1164,8 +1164,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "Turtle (L)",
-      "qty": 48,
-      "amount": 1389500
+      "qty": 51,
+      "amount": 1443500
     },
     {
       "name": "Elephant bag (S)",
@@ -1200,7 +1200,7 @@ const DEFAULT_DATA = {
     },
     {
       "method": "Card",
-      "amount": 17044300.504
+      "amount": 17444300.504
     },
     {
       "method": "MTN Mobile Money",
@@ -1218,11 +1218,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1968,
-      "gross": 39868000,
-      "net": 37503849.49,
-      "discount": 2364150.51,
-      "count": 1034
+      "qty": 1988,
+      "gross": 40368000,
+      "net": 37903849.49,
+      "discount": 2464150.51,
+      "count": 1042
     },
     {
       "vendor": "Apoyo",
@@ -1292,7 +1292,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      4905000
+      5305000
     ],
     "Apoyo": [
       212000,
@@ -1377,7 +1377,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    42
+    44
   ],
   "posMonthlyQty": [
     77,
@@ -1391,7 +1391,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    244
+    264
   ],
   "allProducts": [
     {
@@ -1687,7 +1687,7 @@ const DEFAULT_DATA = {
         7,
         4,
         7,
-        12
+        15
       ],
       "amount": [
         90000,
@@ -1701,7 +1701,7 @@ const DEFAULT_DATA = {
         207500,
         120000,
         210000,
-        360000
+        414000
       ]
     },
     {
@@ -2028,7 +2028,7 @@ const DEFAULT_DATA = {
         0,
         2,
         1,
-        3
+        5
       ],
       "amount": [
         30000,
@@ -2042,7 +2042,7 @@ const DEFAULT_DATA = {
         0,
         30000,
         15000,
-        45000
+        63000
       ]
     },
     {
@@ -2493,7 +2493,7 @@ const DEFAULT_DATA = {
         1,
         0,
         15,
-        0
+        3
       ],
       "amount": [
         6000,
@@ -2507,7 +2507,7 @@ const DEFAULT_DATA = {
         10000,
         0,
         150000,
-        0
+        30000
       ]
     },
     {
@@ -3640,7 +3640,7 @@ const DEFAULT_DATA = {
         1,
         0,
         2,
-        2
+        5
       ],
       "amount": [
         0,
@@ -3654,7 +3654,7 @@ const DEFAULT_DATA = {
         10000,
         0,
         20000,
-        20000
+        38000
       ]
     },
     {
@@ -4229,7 +4229,7 @@ const DEFAULT_DATA = {
         2,
         3,
         21,
-        34
+        36
       ],
       "amount": [
         0,
@@ -4243,7 +4243,7 @@ const DEFAULT_DATA = {
         58000,
         105000,
         719000,
-        1188000
+        1258000
       ]
     },
     {
@@ -5190,7 +5190,7 @@ const DEFAULT_DATA = {
         2,
         0,
         2,
-        0
+        2
       ],
       "amount": [
         0,
@@ -5204,7 +5204,7 @@ const DEFAULT_DATA = {
         60000,
         0,
         60000,
-        0
+        36000
       ]
     },
     {
@@ -6399,7 +6399,7 @@ const DEFAULT_DATA = {
         0,
         0,
         1,
-        1
+        2
       ],
       "amount": [
         0,
@@ -6413,7 +6413,7 @@ const DEFAULT_DATA = {
         0,
         0,
         50000,
-        50000
+        100000
       ]
     },
     {
@@ -6461,7 +6461,7 @@ const DEFAULT_DATA = {
         0,
         0,
         9,
-        2
+        9
       ],
       "amount": [
         0,
@@ -6475,7 +6475,7 @@ const DEFAULT_DATA = {
         0,
         0,
         180000,
-        40000
+        164000
       ]
     },
     {
@@ -6771,7 +6771,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        5
+        6
       ],
       "amount": [
         0,
@@ -6785,7 +6785,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        336000
+        416000
       ]
     },
     {
@@ -6879,68 +6879,6 @@ const DEFAULT_DATA = {
         0,
         0,
         20000
-      ]
-    },
-    {
-      "name": "Cozy Dolly Penguin",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        50000
-      ]
-    },
-    {
-      "name": "basic pouch",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        30000
       ]
     },
     {
@@ -7141,11 +7079,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 157,
-        "gross": 5112000,
-        "net": 4905000,
-        "discount": 207000,
-        "count": 95
+        "qty": 177,
+        "gross": 5612000,
+        "net": 5305000,
+        "discount": 307000,
+        "count": 103
       }
     ],
     "Apoyo": [
@@ -7708,9 +7646,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 179,
-    "zeroOrOneCount": 34,
-    "lessThan5Count": 82,
+    "totalCount": 177,
+    "zeroOrOneCount": 33,
+    "lessThan5Count": 80,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -7776,8 +7714,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Turtle (L)",
-        "qty": 48,
-        "amount": 1389500
+        "qty": 51,
+        "amount": 1443500
       },
       {
         "name": "Whale (S)",
@@ -7831,8 +7769,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Present pouch (L)",
-        "qty": 30,
-        "amount": 415500
+        "qty": 32,
+        "amount": 433500
       },
       {
         "name": "4Africa Lion Crochet",
@@ -7906,8 +7844,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Basic Pouch",
-        "qty": 34,
-        "amount": 234000
+        "qty": 37,
+        "amount": 264000
       },
       {
         "name": "4Africa New Monkey",
@@ -8091,8 +8029,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Present pouch (S)",
-        "qty": 32,
-        "amount": 304000
+        "qty": 35,
+        "amount": 322000
       },
       {
         "name": "Yakana Creatives 1",
@@ -8181,8 +8119,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "T-shirt",
-        "qty": 111,
-        "amount": 2998750
+        "qty": 113,
+        "amount": 3068750
       },
       {
         "name": "4Africa Rhino",
@@ -8336,8 +8274,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Table Mats Poate",
-        "qty": 12,
-        "amount": 360000
+        "qty": 14,
+        "amount": 396000
       },
       {
         "name": "Fruit Coaster Poate",
@@ -8531,8 +8469,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Cozy Doll Penguin",
-        "qty": 2,
-        "amount": 100000
+        "qty": 3,
+        "amount": 150000
       },
       {
         "name": "Present Pouch (S)",
@@ -8541,8 +8479,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Set of 3 Ornaments (X-Mas)",
-        "qty": 11,
-        "amount": 220000
+        "qty": 18,
+        "amount": 344000
       },
       {
         "name": "Bowtie X-Mas ornamanet",
@@ -8591,8 +8529,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "casual bag",
-        "qty": 5,
-        "amount": 336000
+        "qty": 6,
+        "amount": 416000
       },
       {
         "name": "x-mas Angle",
@@ -8608,16 +8546,6 @@ const DEFAULT_DATA = {
         "name": "Pencil case v1",
         "qty": 2,
         "amount": 20000
-      },
-      {
-        "name": "Cozy Dolly Penguin",
-        "qty": 1,
-        "amount": 50000
-      },
-      {
-        "name": "basic pouch",
-        "qty": 3,
-        "amount": 30000
       },
       {
         "name": "wrist pouch",
@@ -13404,7 +13332,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-08T11:52:09.018Z"
+  "lastUploadedAt": "2026-12-08T14:21:59.489Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
