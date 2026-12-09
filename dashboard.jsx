@@ -7643,6 +7643,33 @@ const DEFAULT_DATA = {
       "revenue": 550000,
       "qty": 15,
       "invoices": 10
+    },
+    {
+      "id": 14,
+      "date": "2026-12-04",
+      "month": 11,
+      "name": "via via Christmas Market(3 days)",
+      "revenue": 1206000,
+      "qty": 39,
+      "invoices": 0
+    },
+    {
+      "id": 15,
+      "date": "2026-12-05",
+      "month": 11,
+      "name": "RISU Christmas Market",
+      "revenue": 788000,
+      "qty": 30,
+      "invoices": 14
+    },
+    {
+      "id": 16,
+      "date": "2026-12-06",
+      "month": 11,
+      "name": "German Christmas Market",
+      "revenue": 1766000,
+      "qty": 59,
+      "invoices": 0
     }
   ],
   "productPerformance": {
