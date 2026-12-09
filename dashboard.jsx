@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      6499000
+      6519000
     ],
     "custom": [
       0,
@@ -90,7 +90,7 @@ const DEFAULT_DATA = {
       1163300,
       433300,
       497000,
-      0,
+      1757000,
       0
     ],
     "bold": [
@@ -1208,7 +1208,7 @@ const DEFAULT_DATA = {
     },
     {
       "method": "Airtel Mobile Money",
-      "amount": 2383500
+      "amount": 2403500
     },
     {
       "method": "Bank",
@@ -1218,11 +1218,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1993,
-      "gross": 40418000,
-      "net": 37953849.49,
+      "qty": 1994,
+      "gross": 40438000,
+      "net": 37973849.49,
       "discount": 2464150.51,
-      "count": 1044
+      "count": 1045
     },
     {
       "vendor": "Apoyo",
@@ -1292,7 +1292,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      5355000
+      5375000
     ],
     "Apoyo": [
       212000,
@@ -1377,7 +1377,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    45
+    46
   ],
   "posMonthlyQty": [
     77,
@@ -1391,7 +1391,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    269
+    270
   ],
   "allProducts": [
     {
@@ -4415,7 +4415,7 @@ const DEFAULT_DATA = {
         0,
         0,
         2,
-        0
+        1
       ],
       "amount": [
         0,
@@ -4429,7 +4429,7 @@ const DEFAULT_DATA = {
         0,
         0,
         40000,
-        0
+        20000
       ]
     },
     {
@@ -7079,11 +7079,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 182,
-        "gross": 5662000,
-        "net": 5355000,
+        "qty": 183,
+        "gross": 5682000,
+        "net": 5375000,
         "discount": 307000,
-        "count": 105
+        "count": 106
       }
     ],
     "Apoyo": [
@@ -8176,8 +8176,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Wrist Pouch",
-        "qty": 7,
-        "amount": 132000
+        "qty": 8,
+        "amount": 152000
       },
       {
         "name": "STAR Shea Turmeric Soap",
@@ -13359,7 +13359,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-09T06:32:39.396Z"
+  "lastUploadedAt": "2026-12-09T11:32:48.075Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
