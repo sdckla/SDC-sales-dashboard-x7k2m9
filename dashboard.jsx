@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      6449000
+      6499000
     ],
     "custom": [
       0,
@@ -77,7 +77,7 @@ const DEFAULT_DATA = {
       8692250,
       8102500,
       4931500,
-      3596000
+      7460000
     ],
     "apoyo": [
       212000,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    17
+    19
   ],
   "contacts": [
     26,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    3
+    13
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1029,9 +1029,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Tue",
-      "visits": 139,
+      "visits": 141,
       "contacts": 46,
-      "revenue": 6233600
+      "revenue": 6683600
     },
     {
       "day": "Wed",
@@ -1079,7 +1079,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Germany",
-      "count": 18
+      "count": 19
     },
     {
       "origin": "France",
@@ -1105,7 +1105,7 @@ const DEFAULT_DATA = {
   "visitorType": [
     {
       "type": "Returning / Loyal Customers",
-      "count": 83,
+      "count": 84,
       "color": "#2F6E68"
     },
     {
@@ -1196,7 +1196,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 24468399.97
+      "amount": 24518399.97
     },
     {
       "method": "Card",
@@ -1218,11 +1218,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1988,
-      "gross": 40368000,
-      "net": 37903849.49,
+      "qty": 1993,
+      "gross": 40418000,
+      "net": 37953849.49,
       "discount": 2464150.51,
-      "count": 1042
+      "count": 1044
     },
     {
       "vendor": "Apoyo",
@@ -1292,7 +1292,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      5305000
+      5355000
     ],
     "Apoyo": [
       212000,
@@ -1377,7 +1377,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    44
+    45
   ],
   "posMonthlyQty": [
     77,
@@ -1391,7 +1391,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    264
+    269
   ],
   "allProducts": [
     {
@@ -1470,7 +1470,7 @@ const DEFAULT_DATA = {
         0,
         0,
         9,
-        0
+        2
       ],
       "amount": [
         2500,
@@ -1484,7 +1484,7 @@ const DEFAULT_DATA = {
         0,
         0,
         22500,
-        0
+        5000
       ]
     },
     {
@@ -2896,7 +2896,7 @@ const DEFAULT_DATA = {
         0,
         4,
         15,
-        10
+        13
       ],
       "amount": [
         0,
@@ -2910,7 +2910,7 @@ const DEFAULT_DATA = {
         0,
         60000,
         225000,
-        126000
+        171000
       ]
     },
     {
@@ -7079,11 +7079,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 177,
-        "gross": 5612000,
-        "net": 5305000,
+        "qty": 182,
+        "gross": 5662000,
+        "net": 5355000,
         "discount": 307000,
-        "count": 103
+        "count": 105
       }
     ],
     "Apoyo": [
@@ -7518,13 +7518,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 341,
+    "operatingDays": 342,
     "zeroVisitDays": 101,
-    "zeroVisitPct": 0.2961876832844575,
+    "zeroVisitPct": 0.2953216374269006,
     "zeroSalesDays": 142,
-    "zeroSalesPct": 0.41642228739002934,
-    "top5Concentration": 0.16856753445797956,
-    "totalRevenue": 47140750
+    "zeroSalesPct": 0.4152046783625731,
+    "top5Concentration": 0.16697362407610722,
+    "totalRevenue": 47590750
   },
   "marketEvents": [
     {
@@ -7679,8 +7679,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Bottle Sticker",
-        "qty": 32,
-        "amount": 80000
+        "qty": 34,
+        "amount": 85000
       },
       {
         "name": "Ribbon Hair Band (S)",
@@ -7909,8 +7909,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Shoppers bag V3",
-        "qty": 49,
-        "amount": 702000
+        "qty": 52,
+        "amount": 747000
       },
       {
         "name": "Apoyo Sports Bag (M)",
@@ -13332,7 +13332,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-08T14:21:59.489Z"
+  "lastUploadedAt": "2026-12-09T05:04:52.651Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
