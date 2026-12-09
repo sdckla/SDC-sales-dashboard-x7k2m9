@@ -14536,11 +14536,6 @@ function normalizeCustomOrder(o) {
 
 // 이벤트의 '월'은 항상 '날짜' 문자열에서 다시 계산해서 신뢰함 — 날짜만 입력하고 월을 안 맞춘 채
 // 저장된 예전 데이터(예: 항상 1월로 기본값이 남아있는 경우)도 다음 로드 때 자동으로 바로잡힘
-// 행사 이름에 "(3 days)" 처럼 기간이 적혀 있으면 여러 날 행사로 보고, 일 평균 기준으로 비교함
-function getEventDays(e) {
-  const m = e && e.name ? String(e.name).match(/\((\d+)\s*days?\)/i) : null;
-  return m ? Math.max(1, parseInt(m[1], 10)) : 1;
-}
 function normalizeMarketEvent(e) {
   const m = e.date ? String(e.date).match(/^\d{4}-(\d{1,2})-\d{1,2}/) : null;
   const derivedMonth = m ? Math.min(11, Math.max(0, parseInt(m[1], 10) - 1)) : e.month;
@@ -15891,7 +15886,7 @@ function VisitsTab({
                     {eventEditMode ? (
                       <input value={e.date} onChange={(ev) => updateEventRow(idx, "date", ev.target.value)} placeholder="2026-03-28"
                         style={{ width: 110, padding: "4px 6px", border: `1px solid ${COLORS.border}`, borderRadius: 6, fontSize: 12.5 }} />
-                    ) : (getEventDays(e) > 1 ? `${e.date} (${getEventDays(e)} days)` : e.date)}
+                    ) : e.date}
                   </Td>
                   <Td align="left">
                     {eventEditMode ? (
@@ -15915,11 +15910,10 @@ function VisitsTab({
                     {eventEditMode ? (
                       <input type="number" value={e.invoices} onChange={(ev) => updateEventRow(idx, "invoices", ev.target.value)}
                         style={{ width: 60, padding: "4px 6px", border: `1px solid ${COLORS.border}`, borderRadius: 6, fontSize: 12.5, textAlign: "right", fontFamily: "'IBM Plex Mono', monospace" }} />
-                    ) : (Number(e.invoices) > 0 ? fmtNum(e.invoices) : <span style={{ color: COLORS.inkFaint }}>N/A</span>)}
+                    ) : fmtNum(e.invoices)}
                   </Td>
                   <Td align="right">
-                    {avgDailyRevenue > 0 ? `${(e.revenue / getEventDays(e) / avgDailyRevenue).toFixed(1)}x` : "—"}
-                    {getEventDays(e) > 1 && avgDailyRevenue > 0 && <span style={{ color: COLORS.inkFaint, fontSize: 11 }}> /day</span>}
+                    {avgDailyRevenue > 0 ? `${(e.revenue / avgDailyRevenue).toFixed(1)}x` : "—"}
                   </Td>
                   {eventEditMode && (
                     <Td align="center">
@@ -15938,7 +15932,7 @@ function VisitsTab({
         </div>
         <p style={{ fontSize: 12, color: COLORS.inkFaint, marginTop: 14 }}>
           <Info size={12} style={{ verticalAlign: -1, marginRight: 4 }} />
-          "vs Typical Day" shows how many times the event's revenue was compared to the average daily revenue from the Daily Report ({fmtCompact(avgDailyRevenue)} UGX). (Concentration % is based on POS Data, while this multiple is based on Daily Report — the sources differ.) For multi-day events, the multiple uses the daily average (total ÷ number of days). "N/A" under Transactions means the number of customers was not counted for that event.
+          "vs Typical Day" shows how many times the event's revenue was compared to the average daily revenue from the Daily Report ({fmtCompact(avgDailyRevenue)} UGX). (Concentration % is based on POS Data, while this multiple is based on Daily Report — the sources differ.)
         </p>
       </Card>
 
