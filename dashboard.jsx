@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      6579000
+      6782000
     ],
     "custom": [
       0,
@@ -374,7 +374,8 @@ const DEFAULT_DATA = {
     "seahorse": "SDC",
     "turtle": "SDC",
     "turtle(s)": "SDC",
-    "cozydollypenguin": "SDC"
+    "cozydollypenguin": "SDC",
+    "cozydollelephant": "SDC"
   },
   "extraChannels": [
     {
@@ -1154,8 +1155,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "Casual bag",
-      "qty": 25,
-      "amount": 1828000
+      "qty": 26,
+      "amount": 1876000
     },
     {
       "name": "Book bag V2",
@@ -1218,11 +1219,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1996,
-      "gross": 40498000,
-      "net": 38033849.49,
-      "discount": 2464150.51,
-      "count": 1047
+      "qty": 2000,
+      "gross": 40743000,
+      "net": 38236849.49,
+      "discount": 2506150.51,
+      "count": 1050
     },
     {
       "vendor": "Apoyo",
@@ -1292,7 +1293,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      5435000
+      5638000
     ],
     "Apoyo": [
       212000,
@@ -1377,7 +1378,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    48
+    50
   ],
   "posMonthlyQty": [
     77,
@@ -1391,7 +1392,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    272
+    276
   ],
   "allProducts": [
     {
@@ -1439,7 +1440,7 @@ const DEFAULT_DATA = {
         1,
         1,
         4,
-        2
+        3
       ],
       "amount": [
         200000,
@@ -1453,7 +1454,7 @@ const DEFAULT_DATA = {
         80000,
         80000,
         320000,
-        160000
+        208000
       ]
     },
     {
@@ -6911,6 +6912,68 @@ const DEFAULT_DATA = {
         0,
         20000
       ]
+    },
+    {
+      "name": "Wrist bag (L)",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15000
+      ]
+    },
+    {
+      "name": "Cozy Doll Elephant",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        140000
+      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -7079,11 +7142,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 185,
-        "gross": 5742000,
-        "net": 5435000,
-        "discount": 307000,
-        "count": 108
+        "qty": 189,
+        "gross": 5987000,
+        "net": 5638000,
+        "discount": 349000,
+        "count": 111
       }
     ],
     "Apoyo": [
@@ -7673,9 +7736,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 177,
-    "zeroOrOneCount": 33,
-    "lessThan5Count": 80,
+    "totalCount": 179,
+    "zeroOrOneCount": 34,
+    "lessThan5Count": 82,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -7701,8 +7764,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Casual bag",
-        "qty": 25,
-        "amount": 1828000
+        "qty": 26,
+        "amount": 1876000
       },
       {
         "name": "Bottle Sticker",
@@ -8578,6 +8641,16 @@ const DEFAULT_DATA = {
         "name": "wrist pouch",
         "qty": 1,
         "amount": 20000
+      },
+      {
+        "name": "Wrist bag (L)",
+        "qty": 1,
+        "amount": 15000
+      },
+      {
+        "name": "Cozy Doll Elephant",
+        "qty": 2,
+        "amount": 140000
       }
     ]
   },
@@ -13359,7 +13432,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-10T14:32:33.702Z"
+  "lastUploadedAt": "2026-12-10T18:05:20.613Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
