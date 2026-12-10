@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      6651000
+      6579000
     ],
     "custom": [
       0,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    17
+    16
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1037,7 +1037,7 @@ const DEFAULT_DATA = {
       "day": "Wed",
       "visits": 103,
       "contacts": 32,
-      "revenue": 5697000
+      "revenue": 5625000
     },
     {
       "day": "Thu",
@@ -1196,7 +1196,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 24515399.97
+      "amount": 24443399.97
     },
     {
       "method": "Card",
@@ -1218,11 +1218,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 1997,
-      "gross": 40618000,
-      "net": 38105849.49,
-      "discount": 2512150.51,
-      "count": 1048
+      "qty": 1996,
+      "gross": 40498000,
+      "net": 38033849.49,
+      "discount": 2464150.51,
+      "count": 1047
     },
     {
       "vendor": "Apoyo",
@@ -1292,7 +1292,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      5507000
+      5435000
     ],
     "Apoyo": [
       212000,
@@ -1377,7 +1377,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    49
+    48
   ],
   "posMonthlyQty": [
     77,
@@ -1391,7 +1391,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    273
+    272
   ],
   "allProducts": [
     {
@@ -3423,7 +3423,7 @@ const DEFAULT_DATA = {
         0,
         0,
         2,
-        3
+        2
       ],
       "amount": [
         0,
@@ -3437,7 +3437,7 @@ const DEFAULT_DATA = {
         0,
         0,
         240000,
-        312000
+        240000
       ]
     },
     {
@@ -7079,11 +7079,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 186,
-        "gross": 5862000,
-        "net": 5507000,
-        "discount": 355000,
-        "count": 109
+        "qty": 185,
+        "gross": 5742000,
+        "net": 5435000,
+        "discount": 307000,
+        "count": 108
       }
     ],
     "Apoyo": [
@@ -7523,8 +7523,8 @@ const DEFAULT_DATA = {
     "zeroVisitPct": 0.2944606413994169,
     "zeroSalesDays": 142,
     "zeroSalesPct": 0.4139941690962099,
-    "top5Concentration": 0.16644202522896145,
-    "totalRevenue": 47742750
+    "top5Concentration": 0.16669341262723997,
+    "totalRevenue": 47670750
   },
   "marketEvents": [
     {
@@ -8021,8 +8021,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Elephant bag (L)",
-        "qty": 10,
-        "amount": 1068000
+        "qty": 9,
+        "amount": 996000
       },
       {
         "name": "Tote bag",
@@ -13359,7 +13359,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-09T16:38:17.354Z"
+  "lastUploadedAt": "2026-12-10T09:39:20.095Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
