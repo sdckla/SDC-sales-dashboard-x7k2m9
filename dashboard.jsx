@@ -77,7 +77,7 @@ const DEFAULT_DATA = {
       8692250,
       8102500,
       4931500,
-      9460000
+      12977500
     ],
     "apoyo": [
       212000,
@@ -13432,7 +13432,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-10T18:05:20.613Z"
+  "lastUploadedAt": "2026-12-11T06:31:38.060Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
