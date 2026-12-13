@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      6782000
+      6840000
     ],
     "custom": [
       0,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    22
+    24
   ],
   "contacts": [
     26,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    16
+    20
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1042,9 +1042,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Thu",
-      "visits": 98,
+      "visits": 100,
       "contacts": 31,
-      "revenue": 6332000
+      "revenue": 6390000
     },
     {
       "day": "Fri",
@@ -1197,7 +1197,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 24443399.97
+      "amount": 24704399.97
     },
     {
       "method": "Card",
@@ -1219,27 +1219,27 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2000,
-      "gross": 40743000,
-      "net": 38236849.49,
+      "qty": 2004,
+      "gross": 40791000,
+      "net": 38284849.49,
       "discount": 2506150.51,
-      "count": 1050
+      "count": 1053
     },
     {
       "vendor": "Apoyo",
-      "qty": 876,
-      "gross": 11239000,
-      "net": 10823800.984000001,
+      "qty": 877,
+      "gross": 11242000,
+      "net": 10826800.984000001,
       "discount": 415199.016,
-      "count": 344
+      "count": 345
     },
     {
       "vendor": "4Africa",
-      "qty": 57,
-      "gross": 2223000,
-      "net": 2171500,
+      "qty": 58,
+      "gross": 2230000,
+      "net": 2178500,
       "discount": 51500,
-      "count": 47
+      "count": 48
     },
     {
       "vendor": "Jerrybag",
@@ -1279,7 +1279,7 @@ const DEFAULT_DATA = {
       173000,
       0,
       359000,
-      475000
+      482000
     ],
     "SDC": [
       801499.99,
@@ -1293,7 +1293,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      5638000
+      5686000
     ],
     "Apoyo": [
       212000,
@@ -1307,7 +1307,7 @@ const DEFAULT_DATA = {
       433300,
       452000,
       1757000,
-      621000
+      624000
     ],
     "Jerrybag": [
       225000,
@@ -1378,7 +1378,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    50
+    52
   ],
   "posMonthlyQty": [
     77,
@@ -1392,7 +1392,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    276
+    282
   ],
   "allProducts": [
     {
@@ -1998,7 +1998,7 @@ const DEFAULT_DATA = {
         1,
         4,
         9,
-        2
+        3
       ],
       "amount": [
         13000,
@@ -2012,7 +2012,7 @@ const DEFAULT_DATA = {
         13000,
         52000,
         117000,
-        26000
+        39000
       ]
     },
     {
@@ -2370,7 +2370,7 @@ const DEFAULT_DATA = {
         1,
         5,
         9,
-        4
+        6
       ],
       "amount": [
         10000,
@@ -2384,7 +2384,7 @@ const DEFAULT_DATA = {
         10000,
         50000,
         90000,
-        40000
+        60000
       ]
     },
     {
@@ -2897,7 +2897,7 @@ const DEFAULT_DATA = {
         0,
         4,
         15,
-        13
+        14
       ],
       "amount": [
         0,
@@ -2911,7 +2911,7 @@ const DEFAULT_DATA = {
         0,
         60000,
         225000,
-        171000
+        186000
       ]
     },
     {
@@ -4850,7 +4850,7 @@ const DEFAULT_DATA = {
         4,
         0,
         1,
-        0
+        1
       ],
       "amount": [
         0,
@@ -4864,7 +4864,7 @@ const DEFAULT_DATA = {
         28000,
         0,
         7000,
-        0
+        7000
       ]
     },
     {
@@ -6974,6 +6974,37 @@ const DEFAULT_DATA = {
         0,
         140000
       ]
+    },
+    {
+      "name": "Apoyo Hair band (s)",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3000
+      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -7056,11 +7087,11 @@ const DEFAULT_DATA = {
         "count": 9
       },
       {
-        "qty": 7,
-        "gross": 495000,
-        "net": 475000,
+        "qty": 8,
+        "gross": 502000,
+        "net": 482000,
         "discount": 20000,
-        "count": 7
+        "count": 8
       }
     ],
     "SDC": [
@@ -7142,11 +7173,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 189,
-        "gross": 5987000,
-        "net": 5638000,
+        "qty": 193,
+        "gross": 6035000,
+        "net": 5686000,
         "discount": 349000,
-        "count": 111
+        "count": 114
       }
     ],
     "Apoyo": [
@@ -7228,11 +7259,11 @@ const DEFAULT_DATA = {
         "count": 55
       },
       {
-        "qty": 72,
-        "gross": 661000,
-        "net": 621000,
+        "qty": 73,
+        "gross": 664000,
+        "net": 624000,
         "discount": 40000,
-        "count": 19
+        "count": 20
       }
     ],
     "Jerrybag": [
@@ -7581,13 +7612,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 343,
+    "operatingDays": 344,
     "zeroVisitDays": 101,
-    "zeroVisitPct": 0.2944606413994169,
+    "zeroVisitPct": 0.2936046511627907,
     "zeroSalesDays": 142,
-    "zeroSalesPct": 0.4139941690962099,
-    "top5Concentration": 0.16669341262723997,
-    "totalRevenue": 47670750
+    "zeroSalesPct": 0.4127906976744186,
+    "top5Concentration": 0.1664908467118875,
+    "totalRevenue": 47728750
   },
   "marketEvents": [
     {
@@ -7736,9 +7767,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 179,
-    "zeroOrOneCount": 34,
-    "lessThan5Count": 82,
+    "totalCount": 180,
+    "zeroOrOneCount": 35,
+    "lessThan5Count": 83,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -7854,8 +7885,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Head band",
-        "qty": 31,
-        "amount": 401700
+        "qty": 32,
+        "amount": 414700
       },
       {
         "name": "Present pouch (L)",
@@ -7914,8 +7945,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Fortune Fish (S)",
-        "qty": 77,
-        "amount": 726000
+        "qty": 79,
+        "amount": 746000
       },
       {
         "name": "Kitenge Reflector",
@@ -7999,8 +8030,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Shoppers bag V3",
-        "qty": 52,
-        "amount": 747000
+        "qty": 53,
+        "amount": 762000
       },
       {
         "name": "Apoyo Sports Bag (M)",
@@ -8309,8 +8340,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "4Africa Bracelet",
-        "qty": 10,
-        "amount": 96000
+        "qty": 11,
+        "amount": 103000
       },
       {
         "name": "Apoyo Eco Bag",
@@ -8651,6 +8682,11 @@ const DEFAULT_DATA = {
         "name": "Cozy Doll Elephant",
         "qty": 2,
         "amount": 140000
+      },
+      {
+        "name": "Apoyo Hair band (s)",
+        "qty": 1,
+        "amount": 3000
       }
     ]
   },
@@ -13432,7 +13468,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-13T09:06:43.201Z"
+  "lastUploadedAt": "2026-12-13T13:32:18.748Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
