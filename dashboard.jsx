@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      6840000
+      9317500
     ],
     "custom": [
       0,
@@ -1145,33 +1145,43 @@ const DEFAULT_DATA = {
   "topProducts": [
     {
       "name": "Apoyo Animal (S) + Keyring",
-      "qty": 236,
-      "amount": 3456000
+      "qty": 248,
+      "amount": 3636000
     },
     {
       "name": "T-shirt",
-      "qty": 114,
-      "amount": 3103750
+      "qty": 118,
+      "amount": 3243750
     },
     {
       "name": "Casual bag",
-      "qty": 26,
-      "amount": 1876000
-    },
-    {
-      "name": "Book bag V2",
-      "qty": 66,
-      "amount": 1557000
+      "qty": 25,
+      "amount": 1828000
     },
     {
       "name": "Turtle (L)",
-      "qty": 51,
-      "amount": 1443500
+      "qty": 61,
+      "amount": 1743500
+    },
+    {
+      "name": "Book bag V2",
+      "qty": 73,
+      "amount": 1719500
     },
     {
       "name": "Elephant bag (S)",
-      "qty": 14,
-      "amount": 1350000
+      "qty": 15,
+      "amount": 1450000
+    },
+    {
+      "name": "Mula Pouch",
+      "qty": 119,
+      "amount": 1318800
+    },
+    {
+      "name": "Gloria bag (L)",
+      "qty": 9,
+      "amount": 1305000
     },
     {
       "name": "Kitenge Reflector",
@@ -1179,29 +1189,19 @@ const DEFAULT_DATA = {
       "amount": 1300500
     },
     {
-      "name": "Mula Pouch",
-      "qty": 114,
-      "amount": 1258800
-    },
-    {
       "name": "Apoyo Cup Coaster",
-      "qty": 238,
-      "amount": 1229400.9840000002
-    },
-    {
-      "name": "Gloria bag (L)",
-      "qty": 8,
-      "amount": 1155000
+      "qty": 246,
+      "amount": 1271400.9840000002
     }
   ],
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 24704399.97
+      "amount": 25770399.97
     },
     {
       "method": "Card",
-      "amount": 17444300.504
+      "amount": 17939800.504
     },
     {
       "method": "MTN Mobile Money",
@@ -1219,19 +1219,19 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2004,
-      "gross": 40791000,
-      "net": 38284849.49,
-      "discount": 2506150.51,
-      "count": 1053
+      "qty": 2088,
+      "gross": 43001000,
+      "net": 40444349.49,
+      "discount": 2556650.51,
+      "count": 1092
     },
     {
       "vendor": "Apoyo",
-      "qty": 877,
-      "gross": 11242000,
-      "net": 10826800.984000001,
-      "discount": 415199.016,
-      "count": 345
+      "qty": 907,
+      "gross": 11566000,
+      "net": 11144800.984000001,
+      "discount": 421199.016,
+      "count": 357
     },
     {
       "vendor": "4Africa",
@@ -1293,7 +1293,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      5686000
+      7845500
     ],
     "Apoyo": [
       212000,
@@ -1307,7 +1307,7 @@ const DEFAULT_DATA = {
       433300,
       452000,
       1757000,
-      624000
+      942000
     ],
     "Jerrybag": [
       225000,
@@ -1378,7 +1378,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    52
+    59
   ],
   "posMonthlyQty": [
     77,
@@ -1392,7 +1392,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    282
+    396
   ],
   "allProducts": [
     {
@@ -1440,7 +1440,7 @@ const DEFAULT_DATA = {
         1,
         1,
         4,
-        3
+        2
       ],
       "amount": [
         200000,
@@ -1454,7 +1454,7 @@ const DEFAULT_DATA = {
         80000,
         80000,
         320000,
-        208000
+        160000
       ]
     },
     {
@@ -1533,7 +1533,7 @@ const DEFAULT_DATA = {
         1,
         0,
         1,
-        0
+        1
       ],
       "amount": [
         15000,
@@ -1547,7 +1547,7 @@ const DEFAULT_DATA = {
         4500,
         0,
         5000,
-        0
+        5000
       ]
     },
     {
@@ -1595,7 +1595,7 @@ const DEFAULT_DATA = {
         3,
         2,
         17,
-        9
+        13
       ],
       "amount": [
         6000,
@@ -1609,7 +1609,7 @@ const DEFAULT_DATA = {
         8700,
         6000,
         51000,
-        27000
+        39000
       ]
     },
     {
@@ -1688,7 +1688,7 @@ const DEFAULT_DATA = {
         7,
         4,
         7,
-        15
+        25
       ],
       "amount": [
         90000,
@@ -1702,7 +1702,7 @@ const DEFAULT_DATA = {
         207500,
         120000,
         210000,
-        414000
+        714000
       ]
     },
     {
@@ -1719,7 +1719,7 @@ const DEFAULT_DATA = {
         1,
         2,
         9,
-        2
+        3
       ],
       "amount": [
         60000,
@@ -1733,7 +1733,7 @@ const DEFAULT_DATA = {
         15000,
         30000,
         135000,
-        30000
+        45000
       ]
     },
     {
@@ -1781,7 +1781,7 @@ const DEFAULT_DATA = {
         1,
         1,
         13,
-        5
+        6
       ],
       "amount": [
         10000,
@@ -1795,7 +1795,7 @@ const DEFAULT_DATA = {
         4500,
         5000,
         65000,
-        25000
+        30000
       ]
     },
     {
@@ -1812,7 +1812,7 @@ const DEFAULT_DATA = {
         1,
         1,
         0,
-        0
+        2
       ],
       "amount": [
         30000,
@@ -1826,7 +1826,7 @@ const DEFAULT_DATA = {
         25000,
         30000,
         0,
-        0
+        60000
       ]
     },
     {
@@ -1998,7 +1998,7 @@ const DEFAULT_DATA = {
         1,
         4,
         9,
-        3
+        8
       ],
       "amount": [
         13000,
@@ -2012,7 +2012,7 @@ const DEFAULT_DATA = {
         13000,
         52000,
         117000,
-        39000
+        104000
       ]
     },
     {
@@ -2029,7 +2029,7 @@ const DEFAULT_DATA = {
         0,
         2,
         1,
-        5
+        6
       ],
       "amount": [
         30000,
@@ -2043,7 +2043,7 @@ const DEFAULT_DATA = {
         0,
         30000,
         15000,
-        63000
+        78000
       ]
     },
     {
@@ -2153,7 +2153,7 @@ const DEFAULT_DATA = {
         0,
         2,
         10,
-        1
+        3
       ],
       "amount": [
         13000,
@@ -2167,7 +2167,7 @@ const DEFAULT_DATA = {
         0,
         26000,
         130000,
-        13000
+        39000
       ]
     },
     {
@@ -2184,7 +2184,7 @@ const DEFAULT_DATA = {
         9,
         7,
         25,
-        14
+        26
       ],
       "amount": [
         135000,
@@ -2198,7 +2198,7 @@ const DEFAULT_DATA = {
         135000,
         105000,
         375000,
-        210000
+        390000
       ]
     },
     {
@@ -2339,7 +2339,7 @@ const DEFAULT_DATA = {
         0,
         6,
         44,
-        40
+        48
       ],
       "amount": [
         36000,
@@ -2353,7 +2353,7 @@ const DEFAULT_DATA = {
         0,
         30000,
         222000,
-        204000
+        246000
       ]
     },
     {
@@ -2432,7 +2432,7 @@ const DEFAULT_DATA = {
         0,
         0,
         4,
-        0
+        3
       ],
       "amount": [
         12000,
@@ -2446,7 +2446,7 @@ const DEFAULT_DATA = {
         0,
         0,
         48000,
-        0
+        36000
       ]
     },
     {
@@ -2494,7 +2494,7 @@ const DEFAULT_DATA = {
         1,
         0,
         15,
-        3
+        6
       ],
       "amount": [
         6000,
@@ -2508,7 +2508,7 @@ const DEFAULT_DATA = {
         10000,
         0,
         150000,
-        30000
+        60000
       ]
     },
     {
@@ -2556,7 +2556,7 @@ const DEFAULT_DATA = {
         2,
         2,
         1,
-        1
+        2
       ],
       "amount": [
         0,
@@ -2570,7 +2570,7 @@ const DEFAULT_DATA = {
         30000,
         30000,
         15000,
-        15000
+        30000
       ]
     },
     {
@@ -2649,7 +2649,7 @@ const DEFAULT_DATA = {
         2,
         0,
         5,
-        1
+        6
       ],
       "amount": [
         0,
@@ -2663,7 +2663,7 @@ const DEFAULT_DATA = {
         20000,
         0,
         50000,
-        10000
+        60000
       ]
     },
     {
@@ -2804,7 +2804,7 @@ const DEFAULT_DATA = {
         2,
         0,
         0,
-        0
+        1
       ],
       "amount": [
         0,
@@ -2818,7 +2818,7 @@ const DEFAULT_DATA = {
         30000,
         0,
         0,
-        0
+        15000
       ]
     },
     {
@@ -2866,7 +2866,7 @@ const DEFAULT_DATA = {
         2,
         2,
         14,
-        2
+        7
       ],
       "amount": [
         0,
@@ -2880,7 +2880,7 @@ const DEFAULT_DATA = {
         20800,
         24000,
         168000,
-        24000
+        84000
       ]
     },
     {
@@ -2897,7 +2897,7 @@ const DEFAULT_DATA = {
         0,
         4,
         15,
-        14
+        21
       ],
       "amount": [
         0,
@@ -2911,7 +2911,7 @@ const DEFAULT_DATA = {
         0,
         60000,
         225000,
-        186000
+        291000
       ]
     },
     {
@@ -3114,7 +3114,7 @@ const DEFAULT_DATA = {
         1,
         0,
         1,
-        1
+        6
       ],
       "amount": [
         0,
@@ -3128,7 +3128,7 @@ const DEFAULT_DATA = {
         10000,
         0,
         10000,
-        10000
+        60000
       ]
     },
     {
@@ -3176,7 +3176,7 @@ const DEFAULT_DATA = {
         0,
         0,
         1,
-        2
+        3
       ],
       "amount": [
         0,
@@ -3190,7 +3190,7 @@ const DEFAULT_DATA = {
         0,
         0,
         150000,
-        300000
+        450000
       ]
     },
     {
@@ -3269,7 +3269,7 @@ const DEFAULT_DATA = {
         4,
         1,
         16,
-        0
+        1
       ],
       "amount": [
         0,
@@ -3283,7 +3283,7 @@ const DEFAULT_DATA = {
         76000,
         20000,
         320000,
-        0
+        20000
       ]
     },
     {
@@ -3424,7 +3424,7 @@ const DEFAULT_DATA = {
         0,
         0,
         2,
-        2
+        4
       ],
       "amount": [
         0,
@@ -3438,7 +3438,7 @@ const DEFAULT_DATA = {
         0,
         0,
         240000,
-        240000
+        480000
       ]
     },
     {
@@ -3486,7 +3486,7 @@ const DEFAULT_DATA = {
         3,
         1,
         1,
-        0
+        2
       ],
       "amount": [
         0,
@@ -3500,7 +3500,7 @@ const DEFAULT_DATA = {
         75000,
         25000,
         25000,
-        0
+        40000
       ]
     },
     {
@@ -3641,7 +3641,7 @@ const DEFAULT_DATA = {
         1,
         0,
         2,
-        5
+        6
       ],
       "amount": [
         0,
@@ -3655,7 +3655,7 @@ const DEFAULT_DATA = {
         10000,
         0,
         20000,
-        38000
+        48000
       ]
     },
     {
@@ -3703,7 +3703,7 @@ const DEFAULT_DATA = {
         2,
         4,
         18,
-        9
+        16
       ],
       "amount": [
         0,
@@ -3717,7 +3717,7 @@ const DEFAULT_DATA = {
         50000,
         100000,
         450000,
-        190000
+        352500
       ]
     },
     {
@@ -3734,7 +3734,7 @@ const DEFAULT_DATA = {
         1,
         4,
         5,
-        2
+        4
       ],
       "amount": [
         0,
@@ -3748,7 +3748,7 @@ const DEFAULT_DATA = {
         10000,
         40000,
         50000,
-        20000
+        40000
       ]
     },
     {
@@ -3796,7 +3796,7 @@ const DEFAULT_DATA = {
         0,
         0,
         1,
-        1
+        3
       ],
       "amount": [
         0,
@@ -3810,7 +3810,7 @@ const DEFAULT_DATA = {
         0,
         0,
         20000,
-        20000
+        60000
       ]
     },
     {
@@ -3827,7 +3827,7 @@ const DEFAULT_DATA = {
         0,
         0,
         10,
-        2
+        3
       ],
       "amount": [
         0,
@@ -3841,7 +3841,7 @@ const DEFAULT_DATA = {
         0,
         0,
         990000,
-        200000
+        300000
       ]
     },
     {
@@ -4230,7 +4230,7 @@ const DEFAULT_DATA = {
         2,
         3,
         21,
-        37
+        41
       ],
       "amount": [
         0,
@@ -4244,7 +4244,7 @@ const DEFAULT_DATA = {
         58000,
         105000,
         719000,
-        1293000
+        1433000
       ]
     },
     {
@@ -4974,7 +4974,7 @@ const DEFAULT_DATA = {
         1,
         0,
         1,
-        0
+        1
       ],
       "amount": [
         0,
@@ -4988,7 +4988,7 @@ const DEFAULT_DATA = {
         15000,
         0,
         15000,
-        0
+        15000
       ]
     },
     {
@@ -5098,7 +5098,7 @@ const DEFAULT_DATA = {
         0,
         0,
         6,
-        1
+        4
       ],
       "amount": [
         0,
@@ -5112,7 +5112,7 @@ const DEFAULT_DATA = {
         0,
         0,
         180000,
-        30000
+        114000
       ]
     },
     {
@@ -5191,7 +5191,7 @@ const DEFAULT_DATA = {
         2,
         0,
         2,
-        2
+        10
       ],
       "amount": [
         0,
@@ -5205,7 +5205,7 @@ const DEFAULT_DATA = {
         60000,
         0,
         60000,
-        36000
+        252000
       ]
     },
     {
@@ -6307,7 +6307,7 @@ const DEFAULT_DATA = {
         0,
         0,
         4,
-        4
+        7
       ],
       "amount": [
         0,
@@ -6321,7 +6321,7 @@ const DEFAULT_DATA = {
         0,
         0,
         240000,
-        280000
+        490000
       ]
     },
     {
@@ -6772,7 +6772,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        6
+        8
       ],
       "amount": [
         0,
@@ -6786,7 +6786,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        416000
+        536000
       ]
     },
     {
@@ -6914,38 +6914,7 @@ const DEFAULT_DATA = {
       ]
     },
     {
-      "name": "Wrist bag (L)",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        15000
-      ]
-    },
-    {
-      "name": "Cozy Doll Elephant",
+      "name": "Make up Pouch",
       "qty": [
         0,
         0,
@@ -6972,38 +6941,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        140000
-      ]
-    },
-    {
-      "name": "Apoyo Hair band (s)",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3000
+        30000
       ]
     }
   ],
@@ -7173,11 +7111,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 193,
-        "gross": 6035000,
-        "net": 5686000,
-        "discount": 349000,
-        "count": 114
+        "qty": 277,
+        "gross": 8245000,
+        "net": 7845500,
+        "discount": 399500,
+        "count": 153
       }
     ],
     "Apoyo": [
@@ -7259,11 +7197,11 @@ const DEFAULT_DATA = {
         "count": 55
       },
       {
-        "qty": 73,
-        "gross": 664000,
-        "net": 624000,
-        "discount": 40000,
-        "count": 20
+        "qty": 103,
+        "gross": 988000,
+        "net": 942000,
+        "discount": 46000,
+        "count": 32
       }
     ],
     "Jerrybag": [
@@ -7767,9 +7705,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 180,
-    "zeroOrOneCount": 35,
-    "lessThan5Count": 83,
+    "totalCount": 178,
+    "zeroOrOneCount": 33,
+    "lessThan5Count": 81,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -7795,8 +7733,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Casual bag",
-        "qty": 26,
-        "amount": 1876000
+        "qty": 25,
+        "amount": 1828000
       },
       {
         "name": "Bottle Sticker",
@@ -7810,8 +7748,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Puff Hair Band (S)",
-        "qty": 22,
-        "amount": 107500
+        "qty": 23,
+        "amount": 112500
       },
       {
         "name": "Flower Keyring",
@@ -7820,8 +7758,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Hair Band (S)",
-        "qty": 89,
-        "amount": 265200
+        "qty": 93,
+        "amount": 277200
       },
       {
         "name": "Dried Fruits (S)",
@@ -7835,13 +7773,13 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Turtle (L)",
-        "qty": 51,
-        "amount": 1443500
+        "qty": 61,
+        "amount": 1743500
       },
       {
         "name": "Whale (S)",
-        "qty": 41,
-        "amount": 595500
+        "qty": 42,
+        "amount": 610500
       },
       {
         "name": "Book Bag V2",
@@ -7850,13 +7788,13 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Hair Band (L)",
-        "qty": 52,
-        "amount": 259500
+        "qty": 53,
+        "amount": 264500
       },
       {
         "name": "Picnic bag",
-        "qty": 25,
-        "amount": 687000
+        "qty": 27,
+        "amount": 747000
       },
       {
         "name": "Mini Jerrycan",
@@ -7885,13 +7823,13 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Head band",
-        "qty": 32,
-        "amount": 414700
+        "qty": 37,
+        "amount": 479700
       },
       {
         "name": "Present pouch (L)",
-        "qty": 32,
-        "amount": 433500
+        "qty": 33,
+        "amount": 448500
       },
       {
         "name": "4Africa Lion Crochet",
@@ -7910,13 +7848,13 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Animal (S)",
-        "qty": 32,
-        "amount": 412100
+        "qty": 34,
+        "amount": 438100
       },
       {
         "name": "Apoyo Animal (S) + Keyring",
-        "qty": 236,
-        "amount": 3456000
+        "qty": 248,
+        "amount": 3636000
       },
       {
         "name": "Phone Case Card",
@@ -7940,8 +7878,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Cup Coaster",
-        "qty": 238,
-        "amount": 1229400.9840000002
+        "qty": 246,
+        "amount": 1271400.9840000002
       },
       {
         "name": "Fortune Fish (S)",
@@ -7955,8 +7893,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Coin Pouch",
-        "qty": 37,
-        "amount": 435600
+        "qty": 40,
+        "amount": 471600
       },
       {
         "name": "Plastic Fish",
@@ -7965,8 +7903,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Basic Pouch",
-        "qty": 37,
-        "amount": 264000
+        "qty": 40,
+        "amount": 294000
       },
       {
         "name": "4Africa New Monkey",
@@ -7975,8 +7913,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Seahorse (L)",
-        "qty": 17,
-        "amount": 252000
+        "qty": 18,
+        "amount": 267000
       },
       {
         "name": "Shoppers Bag",
@@ -7990,8 +7928,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Stand Pouch",
-        "qty": 43,
-        "amount": 244000
+        "qty": 48,
+        "amount": 294000
       },
       {
         "name": "Ribbon Hair Band (L)",
@@ -8015,8 +7953,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Dolphin (S)",
-        "qty": 8,
-        "amount": 112500
+        "qty": 9,
+        "amount": 127500
       },
       {
         "name": "Turtle XL",
@@ -8025,13 +7963,13 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Mula Pouch",
-        "qty": 114,
-        "amount": 1258800
+        "qty": 119,
+        "amount": 1318800
       },
       {
         "name": "Shoppers bag V3",
-        "qty": 53,
-        "amount": 762000
+        "qty": 60,
+        "amount": 867000
       },
       {
         "name": "Apoyo Sports Bag (M)",
@@ -8065,8 +8003,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Pencil Case V1",
-        "qty": 28,
-        "amount": 258000
+        "qty": 33,
+        "amount": 308000
       },
       {
         "name": "Leaf keyring",
@@ -8075,8 +8013,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Gloria bag (L)",
-        "qty": 8,
-        "amount": 1155000
+        "qty": 9,
+        "amount": 1305000
       },
       {
         "name": "Whale (L)",
@@ -8090,8 +8028,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Card Pouch",
-        "qty": 41,
-        "amount": 796000
+        "qty": 42,
+        "amount": 816000
       },
       {
         "name": "Apoyo Laptop Pouch (L)",
@@ -8115,8 +8053,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Elephant bag (L)",
-        "qty": 9,
-        "amount": 996000
+        "qty": 11,
+        "amount": 1236000
       },
       {
         "name": "Tote bag",
@@ -8125,8 +8063,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Wrist Bag (L)",
-        "qty": 37,
-        "amount": 859500
+        "qty": 39,
+        "amount": 899500
       },
       {
         "name": "K. Lucky Bag Kitenge",
@@ -8150,8 +8088,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Present pouch (S)",
-        "qty": 35,
-        "amount": 322000
+        "qty": 36,
+        "amount": 332000
       },
       {
         "name": "Yakana Creatives 1",
@@ -8160,13 +8098,13 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Book bag V2",
-        "qty": 66,
-        "amount": 1557000
+        "qty": 73,
+        "amount": 1719500
       },
       {
         "name": "Seahorse (S)",
-        "qty": 45,
-        "amount": 417000
+        "qty": 47,
+        "amount": 437000
       },
       {
         "name": "Apoyo Laptop Pouch (S)",
@@ -8175,13 +8113,13 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Dolphin (L)",
-        "qty": 6,
-        "amount": 109000
+        "qty": 8,
+        "amount": 149000
       },
       {
         "name": "Elephant bag (S)",
-        "qty": 14,
-        "amount": 1350000
+        "qty": 15,
+        "amount": 1450000
       },
       {
         "name": "Jerry Scarf",
@@ -8240,8 +8178,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "T-shirt",
-        "qty": 114,
-        "amount": 3103750
+        "qty": 118,
+        "amount": 3243750
       },
       {
         "name": "4Africa Rhino",
@@ -8360,8 +8298,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Wrist Bag (S)",
-        "qty": 49,
-        "amount": 673500
+        "qty": 50,
+        "amount": 688500
       },
       {
         "name": "Puff Hair Band (L)",
@@ -8380,8 +8318,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Basic Shoulder bag",
-        "qty": 9,
-        "amount": 270000
+        "qty": 12,
+        "amount": 354000
       },
       {
         "name": "STAR Peanut Butter Sim sim & Salt",
@@ -8395,8 +8333,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Table Mats Poate",
-        "qty": 14,
-        "amount": 396000
+        "qty": 22,
+        "amount": 612000
       },
       {
         "name": "Fruit Coaster Poate",
@@ -8575,8 +8513,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Cozy Dolly Elephant",
-        "qty": 8,
-        "amount": 520000
+        "qty": 11,
+        "amount": 730000
       },
       {
         "name": "Cozy Dolly Pig",
@@ -8650,8 +8588,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "casual bag",
-        "qty": 6,
-        "amount": 416000
+        "qty": 8,
+        "amount": 536000
       },
       {
         "name": "x-mas Angle",
@@ -8674,19 +8612,9 @@ const DEFAULT_DATA = {
         "amount": 20000
       },
       {
-        "name": "Wrist bag (L)",
-        "qty": 1,
-        "amount": 15000
-      },
-      {
-        "name": "Cozy Doll Elephant",
+        "name": "Make up Pouch",
         "qty": 2,
-        "amount": 140000
-      },
-      {
-        "name": "Apoyo Hair band (s)",
-        "qty": 1,
-        "amount": 3000
+        "amount": 30000
       }
     ]
   },
@@ -13468,7 +13396,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-14T19:08:42.671Z"
+  "lastUploadedAt": "2026-12-15T15:25:32.021Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
