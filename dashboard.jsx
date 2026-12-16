@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      10174500
+      10440000
     ],
     "custom": [
       0,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    28
+    29
   ],
   "contacts": [
     26,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    81
+    86
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1025,9 +1025,9 @@ const DEFAULT_DATA = {
   "dowStats": [
     {
       "day": "Mon",
-      "visits": 90,
+      "visits": 91,
       "contacts": 34,
-      "revenue": 3446150
+      "revenue": 3487150
     },
     {
       "day": "Tue",
@@ -1043,9 +1043,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Thu",
-      "visits": 100,
+      "visits": 98,
       "contacts": 31,
-      "revenue": 6390000
+      "revenue": 6535000
     },
     {
       "day": "Fri",
@@ -1061,9 +1061,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Sun",
-      "visits": 123,
+      "visits": 125,
       "contacts": 29,
-      "revenue": 6022700
+      "revenue": 6080700
     }
   ],
   "visitorOrigin": [
@@ -1077,7 +1077,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "USA",
-      "count": 23
+      "count": 24
     },
     {
       "origin": "Germany",
@@ -1107,7 +1107,7 @@ const DEFAULT_DATA = {
   "visitorType": [
     {
       "type": "Returning / Loyal Customers",
-      "count": 84,
+      "count": 85,
       "color": "#2F6E68"
     },
     {
@@ -1155,6 +1155,11 @@ const DEFAULT_DATA = {
       "amount": 3243750
     },
     {
+      "name": "Book bag V2",
+      "qty": 84,
+      "amount": 1972000
+    },
+    {
       "name": "Turtle (L)",
       "qty": 65,
       "amount": 1863500
@@ -1163,11 +1168,6 @@ const DEFAULT_DATA = {
       "name": "Casual bag",
       "qty": 25,
       "amount": 1828000
-    },
-    {
-      "name": "Book bag V2",
-      "qty": 75,
-      "amount": 1769500
     },
     {
       "name": "Elephant bag (S)",
@@ -1202,7 +1202,7 @@ const DEFAULT_DATA = {
     },
     {
       "method": "Card",
-      "amount": 17939800.504
+      "amount": 18205300.504
     },
     {
       "method": "MTN Mobile Money",
@@ -1220,11 +1220,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2099,
-      "gross": 43853000,
-      "net": 41246349.49,
-      "discount": 2606650.51,
-      "count": 1100
+      "qty": 2110,
+      "gross": 44148000,
+      "net": 41511849.49,
+      "discount": 2636150.51,
+      "count": 1103
     },
     {
       "vendor": "Apoyo",
@@ -1294,7 +1294,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      8647500
+      8913000
     ],
     "Apoyo": [
       212000,
@@ -1379,7 +1379,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    60
+    61
   ],
   "posMonthlyQty": [
     77,
@@ -1393,7 +1393,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    412
+    423
   ],
   "allProducts": [
     {
@@ -3549,7 +3549,7 @@ const DEFAULT_DATA = {
         0,
         1,
         8,
-        4
+        5
       ],
       "amount": [
         0,
@@ -3563,7 +3563,7 @@ const DEFAULT_DATA = {
         0,
         25000,
         200000,
-        100000
+        122500
       ]
     },
     {
@@ -3704,7 +3704,7 @@ const DEFAULT_DATA = {
         2,
         4,
         18,
-        18
+        27
       ],
       "amount": [
         0,
@@ -3718,7 +3718,7 @@ const DEFAULT_DATA = {
         50000,
         100000,
         450000,
-        402500
+        605000
       ]
     },
     {
@@ -5719,7 +5719,7 @@ const DEFAULT_DATA = {
         1,
         1,
         2,
-        0
+        1
       ],
       "amount": [
         0,
@@ -5733,7 +5733,7 @@ const DEFAULT_DATA = {
         45000,
         45000,
         90000,
-        0
+        40500
       ]
     },
     {
@@ -7143,11 +7143,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 288,
-        "gross": 9097000,
-        "net": 8647500,
-        "discount": 449500,
-        "count": 161
+        "qty": 299,
+        "gross": 9392000,
+        "net": 8913000,
+        "discount": 479000,
+        "count": 164
       }
     ],
     "Apoyo": [
@@ -7583,12 +7583,12 @@ const DEFAULT_DATA = {
   },
   "operationStats": {
     "operatingDays": 349,
-    "zeroVisitDays": 105,
-    "zeroVisitPct": 0.3008595988538682,
-    "zeroSalesDays": 146,
-    "zeroSalesPct": 0.4183381088825215,
-    "top5Concentration": 0.19348225529058402,
-    "totalRevenue": 51022250
+    "zeroVisitDays": 104,
+    "zeroVisitPct": 0.2979942693409742,
+    "zeroSalesDays": 144,
+    "zeroSalesPct": 0.41260744985673353,
+    "top5Concentration": 0.1925613829761295,
+    "totalRevenue": 51266250
   },
   "marketEvents": [
     {
@@ -8105,8 +8105,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Classic Wallet",
-        "qty": 23,
-        "amount": 565000
+        "qty": 24,
+        "amount": 587500
       },
       {
         "name": "Rope Head Band",
@@ -8130,8 +8130,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Book bag V2",
-        "qty": 75,
-        "amount": 1769500
+        "qty": 84,
+        "amount": 1972000
       },
       {
         "name": "Seahorse (S)",
@@ -8450,8 +8450,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Amadilu",
-        "qty": 5,
-        "amount": 225000
+        "qty": 6,
+        "amount": 265500
       },
       {
         "name": "T-shirt with more prints",
@@ -13433,7 +13433,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-15T23:00:27.535Z"
+  "lastUploadedAt": "2026-12-16T09:30:21.895Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
