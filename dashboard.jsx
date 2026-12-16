@@ -132,7 +132,7 @@ const DEFAULT_DATA = {
       87000,
       0,
       58800,
-      0,
+      15400,
       0
     ],
     "sawe": [
@@ -13433,7 +13433,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-16T09:30:21.895Z"
+  "lastUploadedAt": "2026-12-16T11:46:28.935Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
