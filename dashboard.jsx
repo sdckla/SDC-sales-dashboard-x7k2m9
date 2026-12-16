@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      10440000
+      10520000
     ],
     "custom": [
       0,
@@ -1202,7 +1202,7 @@ const DEFAULT_DATA = {
     },
     {
       "method": "Card",
-      "amount": 18205300.504
+      "amount": 18285300.504
     },
     {
       "method": "MTN Mobile Money",
@@ -1220,11 +1220,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2110,
-      "gross": 44148000,
-      "net": 41511849.49,
+      "qty": 2111,
+      "gross": 44228000,
+      "net": 41591849.49,
       "discount": 2636150.51,
-      "count": 1103
+      "count": 1104
     },
     {
       "vendor": "Apoyo",
@@ -1294,7 +1294,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      8913000
+      8993000
     ],
     "Apoyo": [
       212000,
@@ -1379,7 +1379,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    61
+    62
   ],
   "posMonthlyQty": [
     77,
@@ -1393,7 +1393,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    423
+    424
   ],
   "allProducts": [
     {
@@ -5502,7 +5502,7 @@ const DEFAULT_DATA = {
         1,
         0,
         0,
-        1
+        2
       ],
       "amount": [
         0,
@@ -5516,7 +5516,7 @@ const DEFAULT_DATA = {
         80000,
         0,
         0,
-        80000
+        160000
       ]
     },
     {
@@ -7143,11 +7143,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 299,
-        "gross": 9392000,
-        "net": 8913000,
+        "qty": 300,
+        "gross": 9472000,
+        "net": 8993000,
         "discount": 479000,
-        "count": 164
+        "count": 165
       }
     ],
     "Apoyo": [
@@ -7739,7 +7739,7 @@ const DEFAULT_DATA = {
   "productPerformance": {
     "totalCount": 179,
     "zeroOrOneCount": 33,
-    "lessThan5Count": 83,
+    "lessThan5Count": 82,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -8415,8 +8415,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "K. Lucky bag plain",
-        "qty": 4,
-        "amount": 320000
+        "qty": 5,
+        "amount": 400000
       },
       {
         "name": "4Africa Giraffe",
@@ -13433,7 +13433,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-16T11:46:28.935Z"
+  "lastUploadedAt": "2026-12-16T14:19:55.513Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
