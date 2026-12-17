@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      10520000
+      10670000
     ],
     "custom": [
       0,
@@ -1170,6 +1170,11 @@ const DEFAULT_DATA = {
       "amount": 1828000
     },
     {
+      "name": "Gloria bag (L)",
+      "qty": 10,
+      "amount": 1455000
+    },
+    {
       "name": "Elephant bag (S)",
       "qty": 15,
       "amount": 1450000
@@ -1178,11 +1183,6 @@ const DEFAULT_DATA = {
       "name": "Mula Pouch",
       "qty": 119,
       "amount": 1318800
-    },
-    {
-      "name": "Gloria bag (L)",
-      "qty": 9,
-      "amount": 1305000
     },
     {
       "name": "Kitenge Reflector",
@@ -1198,7 +1198,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 27543399.97
+      "amount": 27693399.97
     },
     {
       "method": "Card",
@@ -1220,11 +1220,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2111,
-      "gross": 44228000,
-      "net": 41591849.49,
+      "qty": 2112,
+      "gross": 44378000,
+      "net": 41741849.49,
       "discount": 2636150.51,
-      "count": 1104
+      "count": 1105
     },
     {
       "vendor": "Apoyo",
@@ -1294,7 +1294,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      8993000
+      9143000
     ],
     "Apoyo": [
       212000,
@@ -1379,7 +1379,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    62
+    63
   ],
   "posMonthlyQty": [
     77,
@@ -1393,7 +1393,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    424
+    425
   ],
   "allProducts": [
     {
@@ -3177,7 +3177,7 @@ const DEFAULT_DATA = {
         0,
         0,
         1,
-        3
+        4
       ],
       "amount": [
         0,
@@ -3191,7 +3191,7 @@ const DEFAULT_DATA = {
         0,
         0,
         150000,
-        450000
+        600000
       ]
     },
     {
@@ -7143,11 +7143,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 300,
-        "gross": 9472000,
-        "net": 8993000,
+        "qty": 301,
+        "gross": 9622000,
+        "net": 9143000,
         "discount": 479000,
-        "count": 165
+        "count": 166
       }
     ],
     "Apoyo": [
@@ -8045,8 +8045,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Gloria bag (L)",
-        "qty": 9,
-        "amount": 1305000
+        "qty": 10,
+        "amount": 1455000
       },
       {
         "name": "Whale (L)",
@@ -13433,7 +13433,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-17T05:58:28.355Z"
+  "lastUploadedAt": "2026-12-17T09:45:42.901Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
