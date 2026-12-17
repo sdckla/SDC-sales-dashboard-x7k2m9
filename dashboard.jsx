@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    29
+    36
   ],
   "contacts": [
     26,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    86
+    90
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1037,9 +1037,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Wed",
-      "visits": 103,
+      "visits": 110,
       "contacts": 32,
-      "revenue": 5625000
+      "revenue": 5970500
     },
     {
       "day": "Thu",
@@ -1073,7 +1073,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Korea",
-      "count": 88
+      "count": 90
     },
     {
       "origin": "USA",
@@ -7582,13 +7582,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 349,
+    "operatingDays": 350,
     "zeroVisitDays": 104,
-    "zeroVisitPct": 0.2979942693409742,
+    "zeroVisitPct": 0.29714285714285715,
     "zeroSalesDays": 144,
-    "zeroSalesPct": 0.41260744985673353,
-    "top5Concentration": 0.1925613829761295,
-    "totalRevenue": 51266250
+    "zeroSalesPct": 0.4114285714285714,
+    "top5Concentration": 0.19127233624126289,
+    "totalRevenue": 51611750
   },
   "marketEvents": [
     {
@@ -13433,7 +13433,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-16T14:19:55.513Z"
+  "lastUploadedAt": "2026-12-17T01:47:23.004Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
