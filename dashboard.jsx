@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    36
+    37
   ],
   "contacts": [
     26,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    90
+    91
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1043,9 +1043,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Thu",
-      "visits": 98,
+      "visits": 99,
       "contacts": 31,
-      "revenue": 6535000
+      "revenue": 6685000
     },
     {
       "day": "Fri",
@@ -1077,7 +1077,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "USA",
-      "count": 24
+      "count": 25
     },
     {
       "origin": "Germany",
@@ -1107,7 +1107,7 @@ const DEFAULT_DATA = {
   "visitorType": [
     {
       "type": "Returning / Loyal Customers",
-      "count": 85,
+      "count": 86,
       "color": "#2F6E68"
     },
     {
@@ -7582,13 +7582,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 350,
+    "operatingDays": 351,
     "zeroVisitDays": 104,
-    "zeroVisitPct": 0.29714285714285715,
+    "zeroVisitPct": 0.2962962962962963,
     "zeroSalesDays": 144,
-    "zeroSalesPct": 0.4114285714285714,
-    "top5Concentration": 0.19127233624126289,
-    "totalRevenue": 51611750
+    "zeroSalesPct": 0.41025641025641024,
+    "top5Concentration": 0.19071804952498708,
+    "totalRevenue": 51761750
   },
   "marketEvents": [
     {
@@ -13433,7 +13433,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-17T09:45:42.901Z"
+  "lastUploadedAt": "2026-12-18T00:36:15.282Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
