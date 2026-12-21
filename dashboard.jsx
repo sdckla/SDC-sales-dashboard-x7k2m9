@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      12768000
+      14593000
     ],
     "custom": [
       0,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    53
+    54
   ],
   "contacts": [
     26,
@@ -176,7 +176,7 @@ const DEFAULT_DATA = {
     12,
     24,
     25,
-    4
+    5
   ],
   "sold": [
     77,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    93
+    100
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1068,9 +1068,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Sun",
-      "visits": 125,
-      "contacts": 29,
-      "revenue": 6080700
+      "visits": 126,
+      "contacts": 30,
+      "revenue": 7905700
     }
   ],
   "visitorOrigin": [
@@ -1080,7 +1080,7 @@ const DEFAULT_DATA = {
     },
     {
       "origin": "Korea",
-      "count": 92
+      "count": 93
     },
     {
       "origin": "USA",
@@ -1162,6 +1162,11 @@ const DEFAULT_DATA = {
       "amount": 3408750
     },
     {
+      "name": "Mula Pouch",
+      "qty": 269,
+      "amount": 2848800
+    },
+    {
       "name": "Book bag V2",
       "qty": 85,
       "amount": 1997000
@@ -1187,11 +1192,6 @@ const DEFAULT_DATA = {
       "amount": 1455000
     },
     {
-      "name": "Mula Pouch",
-      "qty": 119,
-      "amount": 1318800
-    },
-    {
       "name": "Kitenge Reflector",
       "qty": 97,
       "amount": 1300500
@@ -1205,11 +1205,11 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 28955399.97
+      "amount": 29135399.97
     },
     {
       "method": "Card",
-      "amount": 18743300.504
+      "amount": 20388300.504
     },
     {
       "method": "MTN Mobile Money",
@@ -1227,11 +1227,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2204,
-      "gross": 46308000,
-      "net": 43491849.49,
-      "discount": 2816150.51,
-      "count": 1137
+      "qty": 2364,
+      "gross": 48388000,
+      "net": 45301849.49,
+      "discount": 3086150.51,
+      "count": 1143
     },
     {
       "vendor": "Apoyo",
@@ -1251,11 +1251,11 @@ const DEFAULT_DATA = {
     },
     {
       "vendor": "Jerrybag",
-      "qty": 142,
-      "gross": 1524000,
-      "net": 1485000,
+      "qty": 143,
+      "gross": 1539000,
+      "net": 1500000,
       "discount": 39000,
-      "count": 72
+      "count": 73
     },
     {
       "vendor": "STAR",
@@ -1301,7 +1301,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      10893000
+      12703000
     ],
     "Apoyo": [
       212000,
@@ -1329,7 +1329,7 @@ const DEFAULT_DATA = {
       15000,
       18000,
       347000,
-      45000
+      60000
     ],
     "others": [
       3000,
@@ -1386,7 +1386,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    83
+    87
   ],
   "posMonthlyQty": [
     77,
@@ -1400,7 +1400,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    545
+    706
   ],
   "allProducts": [
     {
@@ -2378,7 +2378,7 @@ const DEFAULT_DATA = {
         1,
         5,
         9,
-        6
+        7
       ],
       "amount": [
         10000,
@@ -2392,7 +2392,7 @@ const DEFAULT_DATA = {
         10000,
         50000,
         90000,
-        60000
+        70000
       ]
     },
     {
@@ -2874,7 +2874,7 @@ const DEFAULT_DATA = {
         2,
         2,
         14,
-        7
+        157
       ],
       "amount": [
         0,
@@ -2888,7 +2888,7 @@ const DEFAULT_DATA = {
         20800,
         24000,
         168000,
-        84000
+        1614000
       ]
     },
     {
@@ -3060,7 +3060,7 @@ const DEFAULT_DATA = {
         0,
         1,
         10,
-        5
+        9
       ],
       "amount": [
         0,
@@ -3074,7 +3074,7 @@ const DEFAULT_DATA = {
         0,
         10000,
         100000,
-        50000
+        90000
       ]
     },
     {
@@ -5943,7 +5943,7 @@ const DEFAULT_DATA = {
         1,
         0,
         0,
-        0
+        1
       ],
       "amount": [
         0,
@@ -5957,7 +5957,7 @@ const DEFAULT_DATA = {
         100000,
         0,
         0,
-        0
+        100000
       ]
     },
     {
@@ -7416,6 +7416,99 @@ const DEFAULT_DATA = {
         0,
         13000
       ]
+    },
+    {
+      "name": "Sea horse",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        30000
+      ]
+    },
+    {
+      "name": "Elephant bag (s)",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100000
+      ]
+    },
+    {
+      "name": "Jerrycan water bottle",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15000
+      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -7584,11 +7677,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 393,
-        "gross": 11552000,
-        "net": 10893000,
-        "discount": 659000,
-        "count": 198
+        "qty": 553,
+        "gross": 13632000,
+        "net": 12703000,
+        "discount": 929000,
+        "count": 204
       }
     ],
     "Apoyo": [
@@ -7756,11 +7849,11 @@ const DEFAULT_DATA = {
         "count": 17
       },
       {
-        "qty": 7,
-        "gross": 45000,
-        "net": 45000,
+        "qty": 8,
+        "gross": 60000,
+        "net": 60000,
         "discount": 0,
-        "count": 4
+        "count": 5
       }
     ],
     "others": [
@@ -8023,13 +8116,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 353,
+    "operatingDays": 354,
     "zeroVisitDays": 104,
-    "zeroVisitPct": 0.29461756373937675,
+    "zeroVisitPct": 0.2937853107344633,
     "zeroSalesDays": 144,
-    "zeroSalesPct": 0.40793201133144474,
-    "top5Concentration": 0.1848393280696624,
-    "totalRevenue": 53859750
+    "zeroSalesPct": 0.4067796610169492,
+    "top5Concentration": 0.1849662609601372,
+    "totalRevenue": 55684750
   },
   "marketEvents": [
     {
@@ -8178,9 +8271,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 193,
-    "zeroOrOneCount": 41,
-    "lessThan5Count": 94,
+    "totalCount": 196,
+    "zeroOrOneCount": 42,
+    "lessThan5Count": 97,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -8356,8 +8449,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Fortune Fish (S)",
-        "qty": 79,
-        "amount": 746000
+        "qty": 80,
+        "amount": 756000
       },
       {
         "name": "Kitenge Reflector",
@@ -8436,8 +8529,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Mula Pouch",
-        "qty": 119,
-        "amount": 1318800
+        "qty": 269,
+        "amount": 2848800
       },
       {
         "name": "Shoppers bag V3",
@@ -8466,8 +8559,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Pot Gloves",
-        "qty": 120,
-        "amount": 1083000
+        "qty": 124,
+        "amount": 1123000
       },
       {
         "name": "Original bag (S)",
@@ -8926,8 +9019,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Turtle (XL)",
-        "qty": 1,
-        "amount": 100000
+        "qty": 2,
+        "amount": 200000
       },
       {
         "name": "SDC Laptop Pouch",
@@ -9163,6 +9256,21 @@ const DEFAULT_DATA = {
         "name": "Apoyo Lions (S)",
         "qty": 1,
         "amount": 13000
+      },
+      {
+        "name": "Sea horse",
+        "qty": 3,
+        "amount": 30000
+      },
+      {
+        "name": "Elephant bag (s)",
+        "qty": 1,
+        "amount": 100000
+      },
+      {
+        "name": "Jerrycan water bottle",
+        "qty": 1,
+        "amount": 15000
       }
     ]
   },
@@ -13944,7 +14052,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-20T09:19:37.443Z"
+  "lastUploadedAt": "2026-12-21T00:24:05.311Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
