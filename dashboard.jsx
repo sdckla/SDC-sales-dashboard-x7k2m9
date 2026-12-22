@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      14593000
+      14598000
     ],
     "custom": [
       0,
@@ -1205,7 +1205,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 29135399.97
+      "amount": 29140399.97
     },
     {
       "method": "Card",
@@ -1267,11 +1267,11 @@ const DEFAULT_DATA = {
     },
     {
       "vendor": "others",
-      "qty": 41,
-      "gross": 149000,
-      "net": 149000,
+      "qty": 42,
+      "gross": 154000,
+      "net": 154000,
       "discount": 0,
-      "count": 22
+      "count": 23
     }
   ],
   "vendorMonthly": {
@@ -1343,7 +1343,7 @@ const DEFAULT_DATA = {
       12000,
       0,
       12000,
-      68000
+      73000
     ],
     "STAR": [
       0,
@@ -1386,7 +1386,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    87
+    88
   ],
   "posMonthlyQty": [
     77,
@@ -1400,7 +1400,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    706
+    707
   ],
   "allProducts": [
     {
@@ -7276,7 +7276,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        5
+        6
       ],
       "amount": [
         0,
@@ -7290,7 +7290,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        25000
+        30000
       ]
     },
     {
@@ -7935,11 +7935,11 @@ const DEFAULT_DATA = {
         "count": 2
       },
       {
-        "qty": 14,
-        "gross": 68000,
-        "net": 68000,
+        "qty": 15,
+        "gross": 73000,
+        "net": 73000,
         "discount": 0,
-        "count": 7
+        "count": 8
       }
     ],
     "STAR": [
@@ -9234,8 +9234,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "printing sample T-shirts",
-        "qty": 5,
-        "amount": 25000
+        "qty": 6,
+        "amount": 30000
       },
       {
         "name": "Christmas T-shirt",
@@ -14052,7 +14052,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-21T10:29:51.264Z"
+  "lastUploadedAt": "2026-12-22T02:40:57.707Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
