@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      14598000
+      14695500
     ],
     "custom": [
       0,
@@ -383,7 +383,8 @@ const DEFAULT_DATA = {
     "printingsamplet-shirts": "others",
     "christmast-shirt": "SDC",
     "printingsampledyingt-shirts": "others",
-    "apoyolions(s)": "Apoyo"
+    "apoyolions(s)": "Apoyo",
+    "apoyogiraffewithkeyring": "Apoyo"
   },
   "extraChannels": [
     {
@@ -1205,11 +1206,11 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 29140399.97
+      "amount": 29142899.97
     },
     {
       "method": "Card",
-      "amount": 20388300.504
+      "amount": 20483300.504
     },
     {
       "method": "MTN Mobile Money",
@@ -1227,19 +1228,19 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2364,
-      "gross": 48388000,
-      "net": 45301849.49,
+      "qty": 2366,
+      "gross": 48470500,
+      "net": 45384349.49,
       "discount": 3086150.51,
-      "count": 1143
+      "count": 1145
     },
     {
       "vendor": "Apoyo",
-      "qty": 927,
-      "gross": 11904000,
-      "net": 11482800.984000001,
+      "qty": 928,
+      "gross": 11919000,
+      "net": 11497800.984000001,
       "discount": 421199.016,
-      "count": 368
+      "count": 369
     },
     {
       "vendor": "4Africa",
@@ -1301,7 +1302,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      12703000
+      12785500
     ],
     "Apoyo": [
       212000,
@@ -1315,7 +1316,7 @@ const DEFAULT_DATA = {
       433300,
       452000,
       1757000,
-      1280000
+      1295000
     ],
     "Jerrybag": [
       225000,
@@ -1386,7 +1387,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    88
+    90
   ],
   "posMonthlyQty": [
     77,
@@ -1400,7 +1401,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    707
+    710
   ],
   "allProducts": [
     {
@@ -1479,7 +1480,7 @@ const DEFAULT_DATA = {
         0,
         0,
         9,
-        2
+        3
       ],
       "amount": [
         2500,
@@ -1493,7 +1494,7 @@ const DEFAULT_DATA = {
         0,
         0,
         22500,
-        5000
+        7500
       ]
     },
     {
@@ -6997,7 +6998,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        1
+        2
       ],
       "amount": [
         0,
@@ -7011,7 +7012,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        80000
+        160000
       ]
     },
     {
@@ -7509,6 +7510,37 @@ const DEFAULT_DATA = {
         0,
         15000
       ]
+    },
+    {
+      "name": "Apoyo giraffe with keyring",
+      "qty": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "amount": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15000
+      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -7677,11 +7709,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 553,
-        "gross": 13632000,
-        "net": 12703000,
+        "qty": 555,
+        "gross": 13714500,
+        "net": 12785500,
         "discount": 929000,
-        "count": 204
+        "count": 206
       }
     ],
     "Apoyo": [
@@ -7763,11 +7795,11 @@ const DEFAULT_DATA = {
         "count": 55
       },
       {
-        "qty": 123,
-        "gross": 1326000,
-        "net": 1280000,
+        "qty": 124,
+        "gross": 1341000,
+        "net": 1295000,
         "discount": 46000,
-        "count": 43
+        "count": 44
       }
     ],
     "Jerrybag": [
@@ -8271,9 +8303,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 196,
+    "totalCount": 197,
     "zeroOrOneCount": 42,
-    "lessThan5Count": 97,
+    "lessThan5Count": 98,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -8304,8 +8336,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Bottle Sticker",
-        "qty": 34,
-        "amount": 85000
+        "qty": 35,
+        "amount": 87500
       },
       {
         "name": "Ribbon Hair Band (S)",
@@ -9189,8 +9221,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "upcycled tote bag",
-        "qty": 1,
-        "amount": 80000
+        "qty": 2,
+        "amount": 160000
       },
       {
         "name": "whale (L)",
@@ -9269,6 +9301,11 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Jerrycan water bottle",
+        "qty": 1,
+        "amount": 15000
+      },
+      {
+        "name": "Apoyo giraffe with keyring",
         "qty": 1,
         "amount": 15000
       }
@@ -14052,7 +14089,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-22T10:08:57.487Z"
+  "lastUploadedAt": "2026-12-23T01:24:42.994Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
