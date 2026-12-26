@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      15908500
+      15918500
     ],
     "custom": [
       0,
@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    75
+    76
   ],
   "contacts": [
     26,
@@ -176,7 +176,7 @@ const DEFAULT_DATA = {
     12,
     24,
     25,
-    8
+    9
   ],
   "sold": [
     77,
@@ -190,7 +190,7 @@ const DEFAULT_DATA = {
     82,
     53,
     237,
-    175
+    176
   ],
   "monthlyGoalUSD": 1500,
   "exchangeRate": 3500,
@@ -1062,9 +1062,9 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Fri",
-      "visits": 109,
-      "contacts": 33,
-      "revenue": 7115500
+      "visits": 110,
+      "contacts": 34,
+      "revenue": 7125500
     },
     {
       "day": "Sat",
@@ -1211,7 +1211,7 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 29878899.97
+      "amount": 29888899.97
     },
     {
       "method": "Card",
@@ -1273,11 +1273,11 @@ const DEFAULT_DATA = {
     },
     {
       "vendor": "others",
-      "qty": 51,
-      "gross": 201000,
-      "net": 201000,
+      "qty": 53,
+      "gross": 211000,
+      "net": 211000,
       "discount": 0,
-      "count": 25
+      "count": 26
     }
   ],
   "vendorMonthly": {
@@ -1349,7 +1349,7 @@ const DEFAULT_DATA = {
       12000,
       0,
       12000,
-      120000
+      130000
     ],
     "STAR": [
       0,
@@ -1392,7 +1392,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    116
+    117
   ],
   "posMonthlyQty": [
     77,
@@ -1406,7 +1406,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    782
+    784
   ],
   "allProducts": [
     {
@@ -7282,7 +7282,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        14
+        16
       ],
       "amount": [
         0,
@@ -7296,7 +7296,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        70000
+        80000
       ]
     },
     {
@@ -8313,11 +8313,11 @@ const DEFAULT_DATA = {
         "count": 2
       },
       {
-        "qty": 24,
-        "gross": 120000,
-        "net": 120000,
+        "qty": 26,
+        "gross": 130000,
+        "net": 130000,
         "discount": 0,
-        "count": 10
+        "count": 11
       }
     ],
     "STAR": [
@@ -8494,13 +8494,13 @@ const DEFAULT_DATA = {
     ]
   },
   "operationStats": {
-    "operatingDays": 358,
+    "operatingDays": 359,
     "zeroVisitDays": 104,
-    "zeroVisitPct": 0.2905027932960894,
+    "zeroVisitPct": 0.28969359331476324,
     "zeroSalesDays": 144,
-    "zeroSalesPct": 0.4022346368715084,
-    "top5Concentration": 0.18069745308134613,
-    "totalRevenue": 57000250
+    "zeroSalesPct": 0.4011142061281337,
+    "top5Concentration": 0.1806657574734368,
+    "totalRevenue": 57010250
   },
   "marketEvents": [
     {
@@ -9612,8 +9612,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "printing sample T-shirts",
-        "qty": 14,
-        "amount": 70000
+        "qty": 16,
+        "amount": 80000
       },
       {
         "name": "Christmas T-shirt",
@@ -14490,7 +14490,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-25T10:27:36.611Z"
+  "lastUploadedAt": "2026-12-26T01:12:12.984Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
