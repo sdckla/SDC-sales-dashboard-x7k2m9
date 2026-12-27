@@ -162,7 +162,7 @@ const DEFAULT_DATA = {
     37,
     51,
     119,
-    76
+    74
   ],
   "contacts": [
     26,
@@ -176,7 +176,7 @@ const DEFAULT_DATA = {
     12,
     24,
     25,
-    9
+    7
   ],
   "sold": [
     77,
@@ -1038,8 +1038,8 @@ const DEFAULT_DATA = {
   "dowStats": [
     {
       "day": "Mon",
-      "visits": 92,
-      "contacts": 35,
+      "visits": 91,
+      "contacts": 34,
       "revenue": 3492150
     },
     {
@@ -1062,8 +1062,8 @@ const DEFAULT_DATA = {
     },
     {
       "day": "Fri",
-      "visits": 110,
-      "contacts": 34,
+      "visits": 109,
+      "contacts": 33,
       "revenue": 7125500
     },
     {
@@ -8495,8 +8495,8 @@ const DEFAULT_DATA = {
   },
   "operationStats": {
     "operatingDays": 359,
-    "zeroVisitDays": 104,
-    "zeroVisitPct": 0.28969359331476324,
+    "zeroVisitDays": 106,
+    "zeroVisitPct": 0.29526462395543174,
     "zeroSalesDays": 144,
     "zeroSalesPct": 0.4011142061281337,
     "top5Concentration": 0.1806657574734368,
@@ -14490,7 +14490,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-26T09:54:01.149Z"
+  "lastUploadedAt": "2026-12-27T00:49:43.573Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
