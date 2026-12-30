@@ -8416,6 +8416,15 @@ const DEFAULT_DATA = {
       "revenue": 1766000,
       "qty": 59,
       "invoices": 0
+    },
+    {
+      "id": 17,
+      "date": "2026-12-13",
+      "month": 11,
+      "name": "Biz Baz Market(3 days)_Kenya",
+      "revenue": 2792000,
+      "qty": 102,
+      "invoices": 0
     }
   ],
   "productPerformance": {
