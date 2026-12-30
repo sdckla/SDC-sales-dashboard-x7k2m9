@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      16612000
+      16547000
     ],
     "custom": [
       0,
@@ -1337,8 +1337,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "Apoyo Animal (S) + Keyring",
-      "qty": 256,
-      "amount": 3756000
+      "qty": 255,
+      "amount": 3741000
     },
     {
       "name": "Mula Pouch",
@@ -1367,8 +1367,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "Gloria bag (L)",
-      "qty": 10,
-      "amount": 1455000
+      "qty": 9,
+      "amount": 1305000
     },
     {
       "name": "Apoyo Cup Coaster",
@@ -1384,11 +1384,11 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 29840899.97
+      "amount": 29790899.97
     },
     {
       "method": "Card",
-      "amount": 21365800.504
+      "amount": 21350800.504
     },
     {
       "method": "MTN Mobile Money",
@@ -1407,18 +1407,18 @@ const DEFAULT_DATA = {
     {
       "vendor": "SDC",
       "qty": 2465,
-      "gross": 50820500,
-      "net": 46670349.49,
+      "gross": 50770500,
+      "net": 46620349.49,
       "discount": 4150150.51,
       "count": 1192
     },
     {
       "vendor": "Apoyo",
-      "qty": 949,
-      "gross": 12264000,
-      "net": 11836800.984000001,
+      "qty": 948,
+      "gross": 12249000,
+      "net": 11821800.984000001,
       "discount": 427199.016,
-      "count": 378
+      "count": 377
     },
     {
       "vendor": "4Africa",
@@ -1480,7 +1480,7 @@ const DEFAULT_DATA = {
       1476800,
       1224000,
       7918500,
-      14074500
+      14024500
     ],
     "Apoyo": [
       212000,
@@ -1494,7 +1494,7 @@ const DEFAULT_DATA = {
       436300,
       452000,
       1757000,
-      1631000
+      1616000
     ],
     "Jerrybag": [
       225000,
@@ -1565,7 +1565,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    123
+    122
   ],
   "posMonthlyQty": [
     77,
@@ -1579,7 +1579,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    826
+    825
   ],
   "allProducts": [
     {
@@ -2371,7 +2371,7 @@ const DEFAULT_DATA = {
         9,
         7,
         25,
-        34
+        33
       ],
       "amount": [
         135000,
@@ -2385,7 +2385,7 @@ const DEFAULT_DATA = {
         135000,
         105000,
         375000,
-        510000
+        495000
       ]
     },
     {
@@ -3363,7 +3363,7 @@ const DEFAULT_DATA = {
         0,
         0,
         1,
-        4
+        3
       ],
       "amount": [
         0,
@@ -3377,7 +3377,7 @@ const DEFAULT_DATA = {
         0,
         0,
         150000,
-        600000
+        450000
       ]
     },
     {
@@ -5843,7 +5843,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        1
+        2
       ],
       "amount": [
         0,
@@ -5857,7 +5857,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        100000
+        200000
       ]
     },
     {
@@ -7826,8 +7826,8 @@ const DEFAULT_DATA = {
       },
       {
         "qty": 655,
-        "gross": 16067500,
-        "net": 14074500,
+        "gross": 16017500,
+        "net": 14024500,
         "discount": 1993000,
         "count": 254
       }
@@ -7911,11 +7911,11 @@ const DEFAULT_DATA = {
         "count": 55
       },
       {
-        "qty": 144,
-        "gross": 1683000,
-        "net": 1631000,
+        "qty": 143,
+        "gross": 1668000,
+        "net": 1616000,
         "discount": 52000,
-        "count": 52
+        "count": 51
       }
     ],
     "Jerrybag": [
@@ -8567,8 +8567,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Animal (S) + Keyring",
-        "qty": 256,
-        "amount": 3756000
+        "qty": 255,
+        "amount": 3741000
       },
       {
         "name": "Phone Case Card",
@@ -8727,8 +8727,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Gloria bag (L)",
-        "qty": 10,
-        "amount": 1455000
+        "qty": 9,
+        "amount": 1305000
       },
       {
         "name": "Whale (L)",
@@ -9122,8 +9122,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Gloria bag (S)",
-        "qty": 2,
-        "amount": 190000
+        "qty": 3,
+        "amount": 290000
       },
       {
         "name": "Yakana Creatives 2 (L)",
@@ -14195,7 +14195,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-30T10:03:46.863Z"
+  "lastUploadedAt": "2026-12-30T10:42:02.141Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
