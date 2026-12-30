@@ -63,7 +63,7 @@ const DEFAULT_DATA = {
       2113100,
       1694000,
       10393500,
-      16597000
+      16612000
     ],
     "custom": [
       0,
@@ -77,7 +77,7 @@ const DEFAULT_DATA = {
       8692250,
       8102500,
       4931500,
-      20413625
+      23313625
     ],
     "apoyo": [
       212000,
@@ -1333,8 +1333,8 @@ const DEFAULT_DATA = {
     },
     {
       "name": "Apoyo Animal (S) + Keyring",
-      "qty": 255,
-      "amount": 3741000
+      "qty": 256,
+      "amount": 3756000
     },
     {
       "name": "Mula Pouch",
@@ -1380,15 +1380,15 @@ const DEFAULT_DATA = {
   "paymentStats": [
     {
       "method": "Cash",
-      "amount": 29900899.97
+      "amount": 29840899.97
     },
     {
       "method": "Card",
-      "amount": 21284800.504
+      "amount": 21365800.504
     },
     {
       "method": "MTN Mobile Money",
-      "amount": 9225550
+      "amount": 9219550
     },
     {
       "method": "Airtel Mobile Money",
@@ -1402,19 +1402,19 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2466,
-      "gross": 50823500,
-      "net": 46673349.49,
+      "qty": 2465,
+      "gross": 50820500,
+      "net": 46670349.49,
       "discount": 4150150.51,
-      "count": 1193
+      "count": 1192
     },
     {
       "vendor": "Apoyo",
-      "qty": 947,
-      "gross": 12246000,
-      "net": 11818800.984000001,
+      "qty": 949,
+      "gross": 12264000,
+      "net": 11836800.984000001,
       "discount": 427199.016,
-      "count": 376
+      "count": 378
     },
     {
       "vendor": "4Africa",
@@ -1473,7 +1473,7 @@ const DEFAULT_DATA = {
       3157000,
       1525500,
       5703850,
-      1479800,
+      1476800,
       1224000,
       7918500,
       14074500
@@ -1487,10 +1487,10 @@ const DEFAULT_DATA = {
       831600,
       343000,
       1163300,
-      433300,
+      436300,
       452000,
       1757000,
-      1616000
+      1631000
     ],
     "Jerrybag": [
       225000,
@@ -1561,7 +1561,7 @@ const DEFAULT_DATA = {
     20,
     26,
     100,
-    122
+    123
   ],
   "posMonthlyQty": [
     77,
@@ -1575,7 +1575,7 @@ const DEFAULT_DATA = {
     102,
     99,
     526,
-    825
+    826
   ],
   "allProducts": [
     {
@@ -1775,7 +1775,7 @@ const DEFAULT_DATA = {
         9,
         8,
         12,
-        3,
+        4,
         2,
         17,
         13
@@ -1789,7 +1789,7 @@ const DEFAULT_DATA = {
         26400,
         24000,
         36000,
-        8700,
+        11700,
         6000,
         51000,
         39000
@@ -1961,7 +1961,7 @@ const DEFAULT_DATA = {
         3,
         2,
         1,
-        1,
+        3,
         1,
         13,
         9
@@ -1975,7 +1975,7 @@ const DEFAULT_DATA = {
         15000,
         10000,
         5000,
-        4500,
+        14500,
         5000,
         65000,
         45000
@@ -2305,7 +2305,7 @@ const DEFAULT_DATA = {
         6,
         0,
         8,
-        2
+        9
       ],
       "amount": [
         70000,
@@ -2319,7 +2319,7 @@ const DEFAULT_DATA = {
         60000,
         0,
         80000,
-        20000
+        86000
       ]
     },
     {
@@ -2367,7 +2367,7 @@ const DEFAULT_DATA = {
         9,
         7,
         25,
-        33
+        34
       ],
       "amount": [
         135000,
@@ -2381,7 +2381,7 @@ const DEFAULT_DATA = {
         135000,
         105000,
         375000,
-        495000
+        510000
       ]
     },
     {
@@ -3015,7 +3015,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        0,
+        1,
         0,
         2,
         1
@@ -3029,7 +3029,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        0,
+        100000,
         0,
         200000,
         100000
@@ -3917,7 +3917,7 @@ const DEFAULT_DATA = {
         1,
         4,
         5,
-        7
+        10
       ],
       "amount": [
         0,
@@ -3931,7 +3931,7 @@ const DEFAULT_DATA = {
         10000,
         40000,
         50000,
-        70000
+        100000
       ]
     },
     {
@@ -6043,99 +6043,6 @@ const DEFAULT_DATA = {
       ]
     },
     {
-      "name": "Apoy Hairband (S)",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3000,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Apoyo Hairband (L)",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        10000,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Turtle (XL)",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100000,
-        0,
-        0,
-        0
-      ]
-    },
-    {
       "name": "SDC Laptop Pouch",
       "qty": [
         0,
@@ -7469,37 +7376,6 @@ const DEFAULT_DATA = {
       ]
     },
     {
-      "name": "Sea horse",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        30000
-      ]
-    },
-    {
       "name": "Elephant bag (s)",
       "qty": [
         0,
@@ -7559,37 +7435,6 @@ const DEFAULT_DATA = {
         0,
         0,
         15000
-      ]
-    },
-    {
-      "name": "Fruit Coaster (Apple)",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        30000
       ]
     },
     {
@@ -7808,37 +7653,6 @@ const DEFAULT_DATA = {
         0,
         135000
       ]
-    },
-    {
-      "name": "Fruit coaster (Apple)",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36000
-      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -7986,11 +7800,11 @@ const DEFAULT_DATA = {
         "count": 131
       },
       {
-        "qty": 64,
-        "gross": 1521000,
-        "net": 1479800,
+        "qty": 63,
+        "gross": 1518000,
+        "net": 1476800,
         "discount": 41200,
-        "count": 44
+        "count": 43
       },
       {
         "qty": 68,
@@ -8072,11 +7886,11 @@ const DEFAULT_DATA = {
         "count": 32
       },
       {
-        "qty": 26,
-        "gross": 454000,
-        "net": 433300,
+        "qty": 27,
+        "gross": 457000,
+        "net": 436300,
         "discount": 20700,
-        "count": 17
+        "count": 18
       },
       {
         "qty": 29,
@@ -8093,11 +7907,11 @@ const DEFAULT_DATA = {
         "count": 55
       },
       {
-        "qty": 143,
-        "gross": 1668000,
-        "net": 1616000,
+        "qty": 144,
+        "gross": 1683000,
+        "net": 1631000,
         "discount": 52000,
-        "count": 51
+        "count": 52
       }
     ],
     "Jerrybag": [
@@ -8601,9 +8415,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 201,
-    "zeroOrOneCount": 43,
-    "lessThan5Count": 100,
+    "totalCount": 195,
+    "zeroOrOneCount": 41,
+    "lessThan5Count": 94,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -8654,8 +8468,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Hair Band (S)",
-        "qty": 93,
-        "amount": 277200
+        "qty": 94,
+        "amount": 280200
       },
       {
         "name": "Dried Fruits (S)",
@@ -8684,8 +8498,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Hair Band (L)",
-        "qty": 56,
-        "amount": 279500
+        "qty": 58,
+        "amount": 289500
       },
       {
         "name": "Picnic bag",
@@ -8739,8 +8553,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Fruit Coaster",
-        "qty": 40,
-        "amount": 376000
+        "qty": 47,
+        "amount": 442000
       },
       {
         "name": "Apoyo Animal (S)",
@@ -8749,8 +8563,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Apoyo Animal (S) + Keyring",
-        "qty": 255,
-        "amount": 3741000
+        "qty": 256,
+        "amount": 3756000
       },
       {
         "name": "Phone Case Card",
@@ -8854,8 +8668,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Turtle XL",
-        "qty": 7,
-        "amount": 690000
+        "qty": 8,
+        "amount": 790000
       },
       {
         "name": "Mula Pouch",
@@ -8999,8 +8813,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Seahorse (S)",
-        "qty": 50,
-        "amount": 467000
+        "qty": 53,
+        "amount": 497000
       },
       {
         "name": "Apoyo Laptop Pouch (S)",
@@ -9338,21 +9152,6 @@ const DEFAULT_DATA = {
         "amount": 20000
       },
       {
-        "name": "Apoy Hairband (S)",
-        "qty": 1,
-        "amount": 3000
-      },
-      {
-        "name": "Apoyo Hairband (L)",
-        "qty": 2,
-        "amount": 10000
-      },
-      {
-        "name": "Turtle (XL)",
-        "qty": 1,
-        "amount": 100000
-      },
-      {
         "name": "SDC Laptop Pouch",
         "qty": 1,
         "amount": 40000
@@ -9568,11 +9367,6 @@ const DEFAULT_DATA = {
         "amount": 52000
       },
       {
-        "name": "Sea horse",
-        "qty": 3,
-        "amount": 30000
-      },
-      {
         "name": "Elephant bag (s)",
         "qty": 1,
         "amount": 100000
@@ -9581,11 +9375,6 @@ const DEFAULT_DATA = {
         "name": "Jerrycan water bottle",
         "qty": 1,
         "amount": 15000
-      },
-      {
-        "name": "Fruit Coaster (Apple)",
-        "qty": 3,
-        "amount": 30000
       },
       {
         "name": "Apoyo Hair band (s)",
@@ -9621,11 +9410,6 @@ const DEFAULT_DATA = {
         "name": "Wrist bag (S)",
         "qty": 10,
         "amount": 135000
-      },
-      {
-        "name": "Fruit coaster (Apple)",
-        "qty": 4,
-        "amount": 36000
       }
     ]
   },
@@ -14407,7 +14191,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-30T06:37:47.835Z"
+  "lastUploadedAt": "2026-12-30T09:53:34.863Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
