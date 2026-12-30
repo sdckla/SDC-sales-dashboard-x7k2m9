@@ -1392,7 +1392,7 @@ const DEFAULT_DATA = {
     },
     {
       "method": "MTN Mobile Money",
-      "amount": 9214550
+      "amount": 9219550
     },
     {
       "method": "Airtel Mobile Money",
@@ -14195,7 +14195,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-30T09:56:16.805Z"
+  "lastUploadedAt": "2026-12-30T09:59:49.208Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
