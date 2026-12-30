@@ -1194,6 +1194,17 @@ const DEFAULT_DATA = {
       "category": "Government Office",
       "product": "APOYO card pouch",
       "qty": 4
+    },
+    {
+      "id": 73,
+      "groupId": 33,
+      "month": 11,
+      "customer": "Coffee at last",
+      "amount": 2000000,
+      "note": "balance 1,832,400",
+      "category": "Hotel/Restaurant",
+      "product": "* pending payment",
+      "qty": null
     }
   ],
   "customLeads": [],
