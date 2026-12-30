@@ -391,7 +391,9 @@ const DEFAULT_DATA = {
     "apoyosetofcupcoaster": "Apoyo",
     "apoyorhino(s)": "Apoyo",
     "t-shirts": "SDC",
-    "printingproducts": "SDC"
+    "printingproducts": "SDC",
+    "printingproduct5000": "SDC",
+    "printingproduct7000": "SDC"
   },
   "extraChannels": [
     {
@@ -1235,11 +1237,11 @@ const DEFAULT_DATA = {
   "vendorStats": [
     {
       "vendor": "SDC",
-      "qty": 2460,
-      "gross": 51361500,
-      "net": 46647349.49,
-      "discount": 4714150.51,
-      "count": 1190
+      "qty": 2466,
+      "gross": 50823500,
+      "net": 46673349.49,
+      "discount": 4150150.51,
+      "count": 1193
     },
     {
       "vendor": "Apoyo",
@@ -1275,11 +1277,11 @@ const DEFAULT_DATA = {
     },
     {
       "vendor": "others",
-      "qty": 34,
-      "gross": 110000,
-      "net": 110000,
+      "qty": 28,
+      "gross": 84000,
+      "net": 84000,
       "discount": 0,
-      "count": 19
+      "count": 16
     }
   ],
   "vendorMonthly": {
@@ -1309,7 +1311,7 @@ const DEFAULT_DATA = {
       1479800,
       1224000,
       7918500,
-      14048500
+      14074500
     ],
     "Apoyo": [
       212000,
@@ -1351,7 +1353,7 @@ const DEFAULT_DATA = {
       12000,
       0,
       12000,
-      29000
+      3000
     ],
     "STAR": [
       0,
@@ -2851,7 +2853,7 @@ const DEFAULT_DATA = {
         0,
         0,
         2,
-        0
+        1
       ],
       "amount": [
         0,
@@ -2865,7 +2867,7 @@ const DEFAULT_DATA = {
         0,
         0,
         200000,
-        0
+        100000
       ]
     },
     {
@@ -5951,7 +5953,7 @@ const DEFAULT_DATA = {
         1,
         0,
         0,
-        1
+        0
       ],
       "amount": [
         0,
@@ -5965,7 +5967,7 @@ const DEFAULT_DATA = {
         100000,
         0,
         0,
-        100000
+        0
       ]
     },
     {
@@ -6323,7 +6325,7 @@ const DEFAULT_DATA = {
         0,
         0,
         4,
-        8
+        9
       ],
       "amount": [
         0,
@@ -6337,7 +6339,7 @@ const DEFAULT_DATA = {
         0,
         0,
         240000,
-        560000
+        630000
       ]
     },
     {
@@ -7067,7 +7069,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        1
+        5
       ],
       "amount": [
         0,
@@ -7081,7 +7083,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        3000
+        15000
       ]
     },
     {
@@ -7116,7 +7118,7 @@ const DEFAULT_DATA = {
       ]
     },
     {
-      "name": "Printing Sample Goods",
+      "name": "Printing Product 5000",
       "qty": [
         0,
         0,
@@ -7129,7 +7131,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        2
+        20
       ],
       "amount": [
         0,
@@ -7143,38 +7145,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        6000
-      ]
-    },
-    {
-      "name": "Printing Sample Bags",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        20000
+        100000
       ]
     },
     {
@@ -7271,7 +7242,7 @@ const DEFAULT_DATA = {
       ]
     },
     {
-      "name": "T-shirts",
+      "name": "Printing Product 7000",
       "qty": [
         0,
         0,
@@ -7284,7 +7255,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        19
+        3
       ],
       "amount": [
         0,
@@ -7298,7 +7269,7 @@ const DEFAULT_DATA = {
         0,
         0,
         0,
-        101000
+        21000
       ]
     },
     {
@@ -7485,37 +7456,6 @@ const DEFAULT_DATA = {
         0,
         0,
         18000
-      ]
-    },
-    {
-      "name": "Cozy Doll Elephant",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        70000
       ]
     },
     {
@@ -7734,37 +7674,6 @@ const DEFAULT_DATA = {
         0,
         36000
       ]
-    },
-    {
-      "name": "printing products",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        6000
-      ]
     }
   ],
   "vendorMonthlyDetail": {
@@ -7933,11 +7842,11 @@ const DEFAULT_DATA = {
         "count": 199
       },
       {
-        "qty": 649,
-        "gross": 16605500,
-        "net": 14048500,
-        "discount": 2557000,
-        "count": 251
+        "qty": 655,
+        "gross": 16067500,
+        "net": 14074500,
+        "discount": 1993000,
+        "count": 254
       }
     ],
     "Apoyo": [
@@ -8191,11 +8100,11 @@ const DEFAULT_DATA = {
         "count": 2
       },
       {
-        "qty": 7,
-        "gross": 29000,
-        "net": 29000,
+        "qty": 1,
+        "gross": 3000,
+        "net": 3000,
         "discount": 0,
-        "count": 4
+        "count": 1
       }
     ],
     "STAR": [
@@ -8527,9 +8436,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 204,
-    "zeroOrOneCount": 44,
-    "lessThan5Count": 104,
+    "totalCount": 201,
+    "zeroOrOneCount": 43,
+    "lessThan5Count": 100,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -8780,8 +8689,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Turtle XL",
-        "qty": 6,
-        "amount": 590000
+        "qty": 7,
+        "amount": 690000
       },
       {
         "name": "Mula Pouch",
@@ -9275,8 +9184,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Turtle (XL)",
-        "qty": 2,
-        "amount": 200000
+        "qty": 1,
+        "amount": 100000
       },
       {
         "name": "SDC Laptop Pouch",
@@ -9335,8 +9244,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Cozy Dolly Elephant",
-        "qty": 12,
-        "amount": 800000
+        "qty": 13,
+        "amount": 870000
       },
       {
         "name": "Cozy Dolly Pig",
@@ -9455,8 +9364,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Printing Product 3000",
-        "qty": 1,
-        "amount": 3000
+        "qty": 5,
+        "amount": 15000
       },
       {
         "name": "Apoyo laptop pouch (M)",
@@ -9464,14 +9373,9 @@ const DEFAULT_DATA = {
         "amount": 138000
       },
       {
-        "name": "Printing Sample Goods",
-        "qty": 2,
-        "amount": 6000
-      },
-      {
-        "name": "Printing Sample Bags",
-        "qty": 4,
-        "amount": 20000
+        "name": "Printing Product 5000",
+        "qty": 20,
+        "amount": 100000
       },
       {
         "name": "Sdc Apron",
@@ -9489,9 +9393,9 @@ const DEFAULT_DATA = {
         "amount": 15000
       },
       {
-        "name": "T-shirts",
-        "qty": 19,
-        "amount": 101000
+        "name": "Printing Product 7000",
+        "qty": 3,
+        "amount": 21000
       },
       {
         "name": "Apoyo laptop pouch (L)",
@@ -9522,11 +9426,6 @@ const DEFAULT_DATA = {
         "name": "Apoyo Hair band (s)",
         "qty": 6,
         "amount": 18000
-      },
-      {
-        "name": "Cozy Doll Elephant",
-        "qty": 1,
-        "amount": 70000
       },
       {
         "name": "4Africa Big Monkey",
@@ -9562,11 +9461,6 @@ const DEFAULT_DATA = {
         "name": "Fruit coaster (Apple)",
         "qty": 4,
         "amount": 36000
-      },
-      {
-        "name": "printing products",
-        "qty": 2,
-        "amount": 6000
       }
     ]
   },
@@ -14348,7 +14242,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-30T01:52:42.995Z"
+  "lastUploadedAt": "2026-12-30T06:37:47.835Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
