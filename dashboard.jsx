@@ -3084,7 +3084,7 @@ const DEFAULT_DATA = {
         0,
         4,
         15,
-        23
+        24
       ],
       "amount": [
         0,
@@ -3098,7 +3098,7 @@ const DEFAULT_DATA = {
         0,
         60000,
         225000,
-        321000
+        336000
       ]
     },
     {
@@ -5998,7 +5998,7 @@ const DEFAULT_DATA = {
         1,
         0,
         0,
-        0
+        1
       ],
       "amount": [
         0,
@@ -6012,7 +6012,7 @@ const DEFAULT_DATA = {
         30000,
         0,
         0,
-        0
+        30000
       ]
     },
     {
@@ -7256,68 +7256,6 @@ const DEFAULT_DATA = {
       ]
     },
     {
-      "name": "Book Bag v2",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        30000
-      ]
-    },
-    {
-      "name": "Shoppers bag",
-      "qty": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "amount": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        15000
-      ]
-    },
-    {
       "name": "Printing Product 7000",
       "qty": [
         0,
@@ -8428,9 +8366,9 @@ const DEFAULT_DATA = {
     }
   ],
   "productPerformance": {
-    "totalCount": 195,
-    "zeroOrOneCount": 41,
-    "lessThan5Count": 94,
+    "totalCount": 193,
+    "zeroOrOneCount": 38,
+    "lessThan5Count": 92,
     "underperformers": [
       "Ribbon Hair Band (S)(1)",
       "Tyde's 1(1)",
@@ -8691,8 +8629,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Shoppers bag V3",
-        "qty": 62,
-        "amount": 897000
+        "qty": 63,
+        "amount": 912000
       },
       {
         "name": "Apoyo Sports Bag (M)",
@@ -9156,8 +9094,8 @@ const DEFAULT_DATA = {
       },
       {
         "name": "Book bag V2 Zip",
-        "qty": 1,
-        "amount": 30000
+        "qty": 2,
+        "amount": 60000
       },
       {
         "name": "Men's Wallet",
@@ -9358,16 +9296,6 @@ const DEFAULT_DATA = {
         "name": "Sdc Apron",
         "qty": 4,
         "amount": 140000
-      },
-      {
-        "name": "Book Bag v2",
-        "qty": 1,
-        "amount": 30000
-      },
-      {
-        "name": "Shoppers bag",
-        "qty": 1,
-        "amount": 15000
       },
       {
         "name": "Printing Product 7000",
@@ -14204,7 +14132,7 @@ const DEFAULT_DATA = {
       }
     }
   },
-  "lastUploadedAt": "2026-12-30T10:42:02.141Z"
+  "lastUploadedAt": "2026-12-30T13:03:09.943Z"
 };
 
 const PAY_COLORS = [COLORS.teal, COLORS.ochre, COLORS.clay, COLORS.slate, COLORS.olive];
