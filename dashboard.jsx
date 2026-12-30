@@ -1029,6 +1029,171 @@ const DEFAULT_DATA = {
       "category": "Government Office",
       "product": "elephant bag",
       "qty": 3
+    },
+    {
+      "id": 58,
+      "groupId": 43,
+      "month": 11,
+      "customer": "Korean School",
+      "amount": 125000,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "t-shirts logo printing",
+      "qty": 25
+    },
+    {
+      "id": 59,
+      "groupId": 44,
+      "month": 11,
+      "customer": "The better world",
+      "amount": 3471000,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "basic shoulder bag",
+      "qty": 90
+    },
+    {
+      "id": 60,
+      "groupId": 44,
+      "month": 11,
+      "customer": "The better world",
+      "amount": 0,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "apoyo sports bag",
+      "qty": 24
+    },
+    {
+      "id": 61,
+      "groupId": 45,
+      "month": 11,
+      "customer": "Council of Korean Missionaries",
+      "amount": 3864000,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "t-shirts with logo printing",
+      "qty": 112
+    },
+    {
+      "id": 62,
+      "groupId": 46,
+      "month": 11,
+      "customer": "Fontis",
+      "amount": 4200000,
+      "note": "",
+      "category": "Hotel/Restaurant",
+      "product": "chair cover",
+      "qty": 120
+    },
+    {
+      "id": 63,
+      "groupId": 47,
+      "month": 11,
+      "customer": "K-abic",
+      "amount": 665000,
+      "note": "$190 / eco 147",
+      "category": "NGO/Institution",
+      "product": "shoppers bag",
+      "qty": 50
+    },
+    {
+      "id": 64,
+      "groupId": 48,
+      "month": 11,
+      "customer": "Korea Embassy",
+      "amount": 3517500,
+      "note": "$1,005 / eco 147",
+      "category": "Government Office",
+      "product": "book bag",
+      "qty": 100
+    },
+    {
+      "id": 65,
+      "groupId": 48,
+      "month": 11,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "$1,005 / eco 147",
+      "category": "Government Office",
+      "product": "t-shirts with logo printing",
+      "qty": 60
+    },
+    {
+      "id": 66,
+      "groupId": 49,
+      "month": 11,
+      "customer": "AIM",
+      "amount": 1000000,
+      "note": "",
+      "category": "NGO/Institution",
+      "product": "shoppers bag",
+      "qty": 100
+    },
+    {
+      "id": 67,
+      "groupId": 50,
+      "month": 11,
+      "customer": "Good People Kenya",
+      "amount": 2900000,
+      "note": "1,105,000 KRW (실링 환전 후 입금예정)",
+      "category": "NGO/Institution",
+      "product": "keyring",
+      "qty": 200
+    },
+    {
+      "id": 68,
+      "groupId": 50,
+      "month": 11,
+      "customer": "Good People Kenya",
+      "amount": 0,
+      "note": "1,105,000 KRW (실링 환전 후 입금예정)",
+      "category": "NGO/Institution",
+      "product": "picnic bag",
+      "qty": 50
+    },
+    {
+      "id": 69,
+      "groupId": 51,
+      "month": 11,
+      "customer": "KOTRA Kenya",
+      "amount": 1287625,
+      "note": "$320 / eco 147",
+      "category": "Government Office",
+      "product": "shoppers bag",
+      "qty": 50
+    },
+    {
+      "id": 70,
+      "groupId": 51,
+      "month": 11,
+      "customer": "KOTRA Kenya",
+      "amount": 0,
+      "note": "$320 / eco 147",
+      "category": "Government Office",
+      "product": "flower keyring",
+      "qty": 50
+    },
+    {
+      "id": 71,
+      "groupId": 52,
+      "month": 11,
+      "customer": "Korea Embassy",
+      "amount": 283500,
+      "note": "$81",
+      "category": "Government Office",
+      "product": "book bag",
+      "qty": 10
+    },
+    {
+      "id": 72,
+      "groupId": 52,
+      "month": 11,
+      "customer": "Korea Embassy",
+      "amount": 0,
+      "note": "$81",
+      "category": "Government Office",
+      "product": "APOYO card pouch",
+      "qty": 4
     }
   ],
   "customLeads": [
