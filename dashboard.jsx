@@ -1196,14 +1196,7 @@ const DEFAULT_DATA = {
       "qty": 4
     }
   ],
-  "customLeads": [
-    "Missionary Mr. Kim: 112 collar t-shirts",
-    "Fontis: 120 chair cover",
-    "K-embassy: 100 book bags, 60 tshirts with logo printing",
-    "K-abic: 50 shoppers bag with logo attachment",
-    "The better world: 24 apoyo sports bag, 90 basic shoulder bag",
-    "Good people Kenya: 300 custom key rings"
-  ],
+  "customLeads": [],
   "dowStats": [
     {
       "day": "Mon",
